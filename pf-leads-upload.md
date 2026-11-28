@@ -1,6 +1,6 @@
 # رفع ليدز بروبرتي فايندر على The Arabians (كل يوم)
 
-> **⚠️ الطريقة دي اتلغت من 2026-11-28.** ليدز بروبرتي فايندر بقت بتنزل **أوتوماتيك** على الـ CRM الجديد (https://arabian-crm.arabianestate.workers.dev)، عن طريق Enterprise API، وwebhook، ومراجعة كل 15 دقيقة. وشيت The Arabians مبقاش مستخدم.
+> **⚠️ الطريقة دي هتتلغي.** من 2026-11-28 ليدز بروبرتي فايندر **هتنزل أوتوماتيك** (بمجرد ما أحمد يحط المفاتيح في Cloudflare ويدوس Connect) على الـ CRM الجديد (https://arabian-crm.arabianestate.workers.dev)، عن طريق Enterprise API، وwebhook، ومراجعة كل 15 دقيقة. وشيت The Arabians مبقاش مستخدم.
 > - ربط السيلز والكمبوندات، وآخر الليدز، وزرار Sync now: من **Settings ← Property Finder** في الـ CRM.
 > - التفاصيل في `CLAUDE.md` في repo `arabian-crm` (قسم "ربط Property Finder بالـ CRM").
 > - **متستخدمش الخطوات اللي تحت** إلا لو أحمد طلب ده صراحة، لأنها بتكتب في الشيت القديم.

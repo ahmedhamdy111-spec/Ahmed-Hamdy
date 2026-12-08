@@ -1,4 +1,5 @@
 """Palm Hills company-story reel, built on the server. Run: python3 build.py
+Image rule (Ahmed 2026-12-08): real photos of the project itself only; no renders, no people; else a black card.
 Needs work/ to hold: vo_raw.mp3 (Sattar, ElevenLabs), Cairo-*.ttf, logo-light.png, and src/ images
 (official palmhillsdevelopments.com images = o<N>.*, our web_public_listings photos = <project>_<n>.webp).
 Voice is sped up x1.1 (raw 94.9s -> 86.3s); the timeline below is in RAW voice seconds (ElevenLabs Scribe word times)."""
@@ -68,34 +69,34 @@ TL = [
  (16.42, None),          # 6 region by region
  (20.10, "o31.webp"),    # 7 West Cairo
  (22.36, "o101.jpg"),    # 8 PH October 2004
- (23.66, "o110.jpg"),    # 9 Bamboo
+ (23.66, None),    # 9 Bamboo
  (24.56, "o79.webp"),    # 10 Golf Views
  (25.56, "parks_2.webp"),# 11 Palm Parks
  (28.42, "o54.png"),     # 12 Badya
- (30.76, "badya_1.webp"),# 13 3,000 acres
- (34.60, "o114.png"),    # 14 2,700 units
- (38.36, "jirian_1.webp"),# 15 Jirian
- (40.60, "jirian_2.webp"),# 16 361 feddan
+ (30.76, None),# 13 3,000 acres
+ (34.60, None),    # 14 2,700 units
+ (38.36, None),# 15 Jirian
+ (40.60, None),# 16 361 feddan
  (41.62, None),          # 17 PH One
- (42.88, "o49.jpg"),     # 18 The Crown Extension
- (44.90, "o127.jpg"),    # 19 Ritz-Carlton
+ (42.88, None),     # 18 The Crown Extension
+ (44.90, None),    # 19 Ritz-Carlton
  (47.14, None),          # 20 East Cairo
  (48.40, None),          # 21 PH Katameya 2006
- (49.88, "o25.jpg"),     # 22 Village Gate
+ (49.88, None),     # 22 Village Gate
  (53.32, "o35.jpg"),     # 23 Village Gardens Katameya
  (56.36, "o88.jpg"),     # 24 PH New Cairo
  (59.96, "o124.jfif"),   # 25 8bn financing
- (63.40, "vdlc_1.webp"), # 26 Village de la Capitale
- (66.18, "o91.png"),     # 27 North Coast / Hacienda Bay
- (67.56, "o41.jpg"),     # 28 Hacienda White
- (69.40, "o125.jfif"),   # 29 Hacienda West
- (71.48, "heneish_1.webp"),# 30 Heneish
- (72.42, "blue_2.webp"), # 31 Blue
- (75.32, "o111.jpg"),    # 32 Ras El Hekma
- (78.00, "o58.png"),     # 33 5.65M
- (80.28, "o108.png"),    # 34 4.8 km
- (82.84, "o105.png"),    # 35 86%
- (85.20, "o56.png"),     # 36 Alexandria
+ (63.40, None), # 26 Village de la Capitale
+ (66.18, None),     # 27 North Coast / Hacienda Bay
+ (67.56, None),     # 28 Hacienda White
+ (69.40, None),   # 29 Hacienda West
+ (71.48, None),# 30 Heneish
+ (72.42, None), # 31 Blue
+ (75.32, None),    # 32 Ras El Hekma
+ (78.00, None),     # 33 5.65M
+ (80.28, None),    # 34 4.8 km
+ (82.84, None),    # 35 86%
+ (85.20, None),     # 36 Alexandria
  (89.54, None),          # 37 Abu Dhabi
  (91.54, None),          # 38 Saadiyat
 ]

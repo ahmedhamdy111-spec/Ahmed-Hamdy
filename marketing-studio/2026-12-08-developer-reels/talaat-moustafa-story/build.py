@@ -61,52 +61,60 @@ def frame(name, out, fx=0.5):
 def black(out, dur):
     run(["ffmpeg", "-y", "-loglevel", "error", "-f", "lavfi", "-i", f"color=c=0x0b0b0b:s=1080x1920:r=30:d={dur}", "-c:v", "libx264", "-crf", "17", "-pix_fmt", "yuv420p", out])
 
-# ---------- timeline: (raw end time in v3 voice seconds, images or None for black) ----------
-# v3 voice = new lines 1-2 (Talaat Moustafa in English) + Hisham line + v1 take (offset +7.23s) + new CTA
+# ---------- timeline: (raw end time in v4 voice seconds, images or None for black) ----------
+# v4 voice = lines 1-2 + Hisham (test take #4) + v1 take (+5.07s) + new SouthMed clip (at 74.23s) + v1 take (+27.61s) + CTA
 TL = [
  (3.22, ['madinaty_nawy_1760.webp', 'madinaty_tmg_02_aerial.webp']),  # 0 hook
  (6.36, ['madinaty_tmg_18_tmg92.jpg', 'rehab_tmg_08_sporting.jpg']),  # 1 130k delivered
  (9.6, ['madinaty_nawy_1761.webp', 'rehab_tmg_01_city.jpg']),  # 2 55 years
  (13.92, ['madinaty_nawy_1765.webp', 'madinaty_nawy_3673.webp']),  # 3 founder + 3 sons
- (19.83, ['madinaty_tmg_17_centralpark.jpg', 'madinaty_nawy_1762.webp']),  # 4 Hisham Talaat Moustafa
- (22.95, ['mayfair_tmg_01.jpg']),  # 5 1986-1994 first projects
- (24.19, ['rabwa_tmg_01.jpg']),  # 6 Al Rabwa
- (25.39, ['mayfair_tmg_02_club.jpg']),  # 7 May Fair
- (27.03, ['virginia_tmg_01.jpg']),  # 8 Virginia Beach
- (28.95, ['rabwa_tmg_01.jpg+mayfair_tmg_01.jpg']),  # 9 all inhabited
- (31.39, ['rehab_tmg_10_club2026.webp', 'rehab_tmg_07_gateway.jpg']),  # 10 Al Rehab 1997
- (33.35, ['rehab_tmg_03_mall1.jpg+rehab_tmg_05_souk.jpg']),  # 11 10M sqm
- (35.91, ['rehab_tmg_12_foodcourt.jpg', 'rehab_tmg_06_avenue.jpg+rehab_tmg_04_mall2.jpg']),  # 12 300k residents
- (38.15, ['madinaty_tmg_01_gate.jpg', 'madinaty_nawy_3675.webp']),  # 13 Madinaty 2006
- (39.47, ['madinaty_tmg_02_aerial.webp']),  # 14 8000 feddan
- (41.47, ['madinaty_nawy_1764.webp', 'madinaty_nawy_1763.webp+madinaty_nawy_3683.webp']),  # 15 400k residents
- (44.79, ['madinaty_tmg_34_southpark.jpg', 'madinaty_tmg_24_education.jpg', 'madinaty_tmg_13_transport.jpg']),  # 16 1M by 2035
- (47.11, ['madinaty_tmg_04_sporting.webp', 'madinaty_tmg_20_sporting_club.jpg']),  # 17 club 200 feddan
- (48.99, ['madinaty_tmg_03_golf.webp']),  # 18 golf 18 holes
- (50.03, ['madinaty_tmg_38_oam_header.webp']),  # 19 Open Air Mall
- (52.07, ['madinaty_tmg_16_strip.jpg']),  # 20 The Strip 7 km
- (54.23, ['spine_tmg_01.jpg']),  # 21 The Spine (render)
- (56.23, ['spine_nawy_g03.webp']),  # 22 165 towers (render)
- (58.55, ['spine_tmg_02.jpg']),  # 23 70% green (render)
- (60.31, ['celia_tmg_01_villas.jpg']),  # 24 Celia
- (63.11, ['celia_tmg_09_mosque.jpeg']),  # 25 500 feddan
- (66.03, ['celia_nawy_3637.webp']),  # 26 Green River (render)
- (67.35, ['celia_tmg_08_clubhouse.jpg']),  # 27 delivering
- (70.55, ['noor_tmg_01_main.jpg']),  # 28 Noor 2021 (render)
- (71.71, ['noor_nawy_g01.webp']),  # 29 5000 feddan (render)
- (74.07, ['noor_nawy_g05.webp']),  # 30 500bn (render)
- (76.39, ['noor_tmg_10_club.jpg']),  # 31 first handover (render)
- (78.31, ['southmed_tmg_03_beach.png']),  # 32 SouthMed (render)
- (80.15, ['southmed_tmg_05_marina.png']),  # 33 23M sqm (render)
- (82.23, ['southmed_tmg_04_lagoon.png']),  # 34 8 km beach (render)
- (84.51, ['hotel_tmg_01_fs_nileplaza.webp']),  # 35 FS Nile Plaza
- (86.07, ['hotel_tmg_04_fs_sharm.webp']),  # 36 FS Sharm
- (88.31, ['hotel_tmg_03_sanstefano.webp']),  # 37 FS San Stefano
- (89.71, ['hotel_tmg_02_kempinski.webp']),  # 38 Kempinski Nile
- (92.79, None),  # 39 Banan Riyadh
- (94.19, None),  # 40 Jood & Yamal Muscat
- (97.71, None),  # 41 Baghdad
- (103.54, ['madinaty_tmg_39_final.webp', 'madinaty_nawy_1761.webp', 'rehab_tmg_08_sporting.jpg']),  # 42 9M26 sales
+ (17.67, ['madinaty_tmg_17_centralpark.jpg', 'madinaty_nawy_1762.webp']),  # 4 Hisham Talaat Moustafa
+ (20.79, ['mayfair_tmg_01.jpg']),  # 5 1986-1994
+ (22.03, ['rabwa_tmg_01.jpg']),  # 6 Al Rabwa
+ (23.23, ['mayfair_tmg_02_club.jpg']),  # 7 May Fair
+ (24.87, ['virginia_tmg_01.jpg']),  # 8 Virginia Beach
+ (26.79, ['rabwa_tmg_01.jpg+mayfair_tmg_01.jpg']),  # 9 all inhabited
+ (29.23, ['rehab_tmg_10_club2026.webp', 'rehab_tmg_07_gateway.jpg']),  # 10 Al Rehab 1997
+ (31.19, ['rehab_commons_01.jpg+rehab_tmg_05_souk.jpg']),  # 11 10M sqm
+ (33.75, ['rehab_tmg_12_foodcourt.jpg', 'rehab_commons_02.jpg+rehab_tmg_04_mall2.jpg']),  # 12 300k residents
+ (35.99, ['madinaty_tmg_01_gate.jpg', 'madinaty_nawy_3675.webp']),  # 13 Madinaty 2006
+ (37.31, ['madinaty_tmg_02_aerial.webp']),  # 14 8000 feddan
+ (39.31, ['madinaty_nawy_1764.webp', 'madinaty_nawy_1763.webp+madinaty_nawy_3683.webp']),  # 15 400k residents
+ (42.63, ['madinaty_tmg_34_southpark.jpg', 'madinaty_tmg_24_education.jpg', 'madinaty_tmg_13_transport.jpg']),  # 16 1M by 2035
+ (44.95, ['madinaty_tmg_04_sporting.webp', 'madinaty_tmg_20_sporting_club.jpg']),  # 17 club 200 feddan
+ (46.83, ['madinaty_tmg_03_golf.webp']),  # 18 golf
+ (47.87, ['madinaty_tmg_38_oam_header.webp']),  # 19 Open Air Mall
+ (49.91, ['madinaty_tmg_16_strip.jpg']),  # 20 The Strip
+ (52.07, ['spine_tmg_01.jpg']),  # 21 The Spine (render)
+ (54.07, ['spine_nawy_g03.webp']),  # 22 165 towers (render)
+ (56.39, ['spine_tmg_02.jpg']),  # 23 70% green (render)
+ (58.15, ['celia_ahmed_01.jpg']),  # 24 Celia (Ahmed's photo)
+ (60.95, ['celia_tmg_01_villas.jpg']),  # 25 500 feddan
+ (63.87, ['celia_tmg_09_mosque.jpeg']),  # 26 Green River
+ (65.19, ['celia_tmg_08_clubhouse.jpg']),  # 27 delivering
+ (68.39, ['noor_ahmed_01.jpg']),  # 28 Noor (Ahmed's photo)
+ (69.55, ['noor_nawylisting_05.jpg']),  # 29 5000 feddan
+ (71.91, ['noor_nawylisting_01.jpg+noor_nawylisting_07.jpg', 'noor_nawylisting_04.jpg']),  # 30 500bn
+ (74.23, ['noor_nawylisting_06.jpg+noor_nawylisting_08.jpg']),  # 31 first handover
+ (76.75, ['southmed_tmg_03_beach.png']),  # 32 SouthMed (render)
+ (78.55, ['southmed_nawy_9057.webp']),  # 33 23M sqm (render)
+ (80.75, ['southmed_nawy_9058.webp']),  # 34 km 165 (render)
+ (82.71, ['southmed_tmg_03_beach.png']),  # 35 8 km beach (render)
+ (85.07, ['southmed_tmg_04_lagoon.png']),  # 36 crystal lagoons (render)
+ (86.47, ['southmed_tmg_05_marina.png']),  # 37 marina (render)
+ (89.19, ['southmed_nawy_9059.webp']),  # 38 golf (render)
+ (90.39, ['southmed_nawy_9060.webp']),  # 39 open air mall (render)
+ (91.87, ['southmed_tmg_01_marinatower.jpg']),  # 40 hotels (render)
+ (95.43, ['southmed_nawy_9061.webp']),  # 41 all year (render)
+ (102.61, ['southmed_nawy_9062.webp', 'southmed_nawy_9063.webp']),  # 42 SouthMed 130bn sales (render)
+ (104.89, ['hotel_tmg_01_fs_nileplaza.webp', 'fs-nileplaza_commons_01.jpg']),  # 43 FS Nile Plaza
+ (106.45, ['hotel_tmg_04_fs_sharm.webp']),  # 44 FS Sharm
+ (108.69, ['hotel_tmg_03_sanstefano.webp', 'fs-sanstefano_commons_01.jpg']),  # 45 FS San Stefano
+ (110.09, ['hotel_tmg_02_kempinski.webp']),  # 46 Kempinski Nile
+ (113.17, ['banan_tmgmedia_01_model.jpg']),  # 47 Banan Riyadh (model photo)
+ (114.57, None),  # 48 Jood & Yamal Muscat
+ (118.09, None),  # 49 Baghdad
+ (123.92, ['madinaty_tmg_39_final.webp', 'madinaty_commons_03.jpg', 'rehab_tmg_08_sporting.jpg']),  # 50 9M26 sales
 ]
 T = [0.0] + [round(e / SPEED, 3) for e, _ in TL]
 ENDT = T[-1]
@@ -198,15 +206,23 @@ ev(30, big("500", "مليار جنيه", "استثمارات", 420, 150))
 ev(31, L(Wh, 110, "اول وحداتها") + NL + L(R, 160, "اتسلمت") + NL + L(Wh, 110, "السنة دي"))
 ev(32, region("الساحل الشمالي") + NL + L(R, 170, "ساوث ميد"))
 ev(33, big("23", "مليون متر", None, 440, 160))
-ev(34, L(Wh, 120, "شاطئ طوله") + NL + big("8", "كيلو", None, 440, 160))
-ev(35, L(Wh, 110, "الفنادق") + NL + proj("فور سيزونز", "نايل بلازا"))
-ev(36, proj("فور سيزونز", "شرم الشيخ"))
-ev(37, proj("فور سيزونز", "سان ستيفانو - اسكندرية"))
-ev(38, proj("كمبينسكي", "نايل"))
-ev(39, L(Wh, 120, "وبره مصر") + NL + L(R, 200, "بنان - الرياض") + NL + big("10", "مليون متر", None, 260, 120))
-ev(40, proj("جود ويمال", "مسقط - عمان"))
-ev(41, proj("بغداد", "مشروع لحوالي") + NL + big("250,000", "ساكن", None, 240, 120))
-ev(42, L(Wh, 110, "في اول 9 شهور من 2026") + NL + big("+290", "مليار جنيه", "مبيعات", 400, 150))
+ev(34, L(Wh, 120, "عند") + NL + big("165", "الكيلو", None, 420, 150))
+ev(35, L(Wh, 120, "شاطئ طوله") + NL + big("8", "كيلو", None, 440, 160))
+ev(36, proj("بحيرات كريستال", "تقدر تعوم فيها", 170))
+ev(37, proj("مارينا", "لليخوت"))
+ev(38, L(Wh, 120, "ملاعب جولف") + NL + big("18", "حفرة", "قدام البحر", 400, 150))
+ev(39, proj("اوبن اير مول"))
+ev(40, proj("مجموعة من الفنادق", None, 150))
+ev(41, L(Wh, 120, "معمولة تعيش فيها") + NL + L(R, 190, "طول السنة") + NL + L(Wh, 100, "مش في الصيف بس"))
+ev(42, L(Wh, 100, "ساوث ميد في اول 9 شهور من 2026") + NL + big("+130", "مليار جنيه", "مبيعات", 400, 150))
+ev(43, L(Wh, 110, "الفنادق") + NL + proj("فور سيزونز", "نايل بلازا"))
+ev(44, proj("فور سيزونز", "شرم الشيخ"))
+ev(45, proj("فور سيزونز", "سان ستيفانو - اسكندرية"))
+ev(46, proj("كمبينسكي", "نايل"))
+ev(47, L(Wh, 120, "وبره مصر") + NL + L(R, 200, "بنان - الرياض") + NL + big("10", "مليون متر", None, 260, 120))
+ev(48, proj("جود ويمال", "مسقط - عمان"))
+ev(49, proj("بغداد", "مشروع لحوالي") + NL + big("250,000", "ساكن", None, 240, 120))
+ev(50, L(Wh, 110, "في اول 9 شهور من 2026") + NL + big("+290", "مليار جنيه", "مبيعات", 400, 150))
 open("cap.ass", "w", encoding="utf-8").write(a)
 
 sil = os.path.join(W, f"{NAME}_silent.mp4")

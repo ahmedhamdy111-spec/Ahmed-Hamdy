@@ -18,6 +18,17 @@
 | S12 | 86% خضرة | 2026-07-11: "Yasseen Mansour, Chairman and group CEO ... highlighting Hacienda Ras El Hekma's 4.8 km beachfront, 86% green spaces" | N |
 | S13 | حفلة الإطلاق | 2026-08-15: "officially unveiled Hacienda Ras El Hekma ... live performances by Amr Diab and Hussain Al Jassmi" | N |
 
+## زيادات النسخة 2
+| # | المعلومة | النص الأصلي | الصفحة |
+|---|---|---|---|
+| IR | 20 ألف وحدة اتسلمت | Indicators: "20 K Delivered Units" (ومعاها "EGP 480 bn Cumulative Net Sales"، و"EGP 25.5 bn 2025 Revenue") | https://ir.palmhillsdevelopments.com/ |
+| IR2 | جيريان | June 1, 2025: "unveils Palm Hills Jirian—a transformative residential project featuring a branch of the Nile River in New Sheikh Zayed spanning 361 feddan" | IR، Press Releases |
+| IR3 | أبوظبي | May 24, 2025: "enters into an agreement to develop a 1.87 million sqm plot of land located adjacent to Saadiyat Island in Abu Dhabi" | IR، Press Releases |
+| H | سنين إطلاق المشاريع | «Palm Hills History» في `/en/about-us` (API `AboutUs/GetHistory`): Palm Hills October 2004، Bamboo 2005، Golf Views 2006، Palm Hills Katameya 1 2006، Palm Parks 2007، Hacienda Bay 2007، Village Gate 2008، Village Gardens Katameya 2009، Hacienda White 2009، Palm Hills Katameya 2 2010، Palm Hills New Cairo 2016، Hacienda West 2017، Badya 2018، Palm Hills Alexandria 2019، Hacienda Heneish 2024، Hacienda Blue 2025، Jirian 2025، The Ritz-Carlton Residences 2025، The Crown Extension 2026، Village de la Capitale 2026 (New Capital)، Palm Hills One 2026 (West Cairo)، Hacienda Ras El Hekma 2026 | A |
+| ⚠️ | عدد المشاريع | About statistics "50 Projects" · IR "an impressive roster of 34 projects" · About SEO description "roster of 29 projects" | A، IR |
+
+**المنطقة:** للمشاريع اللي الموقع بيكتب منطقتها (Palm Hills One وThe Crown Extension = West Cairo، وVillage de la Capitale = New Capital، وHacienda Heneish وBlue = North Coast) اتاخدت من الموقع. والباقي من الداتابيز بتاعتنا ومن الاسم (Katameya في الشرق، وHacienda في الساحل، وOctober في الغرب).
+
 ## اتشال عن قصد
 - "Egypt's first sustainable and smart city" (بادية): وصف الشركة لنفسها، ومش رقم نقدر نتأكد منه.
 - "37.8 million sqm" (portfolio) على نفس صفحة A جنب "40.5 M SQM Land Bank": رقمين مختلفين لحاجتين مختلفين، فاستخدمنا رقم الأرض بس.

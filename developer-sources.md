@@ -26,3 +26,45 @@
 
 ## المطوّرين
 (جدول المواقع الرسمية تحت)
+
+**إزاي تقرا الجدول:**
+- ✅ = موقع الشركة نفسه ظهر في البحث، أو اتفتح.
+- ⚠️ = الدومين جه من دليل (ZoomInfo، أو LinkedIn، أو غيرهم)، ولازم يتفتح ويتأكد منه قبل ما نستخدمه.
+- ❌ = ملقيناش موقع. نستخدم ناوي والأخبار، ونعلّم المعلومة إنها «مصدر تاني».
+
+| المطوّر | الموقع الرسمي | موقع المستثمرين / البورصة | يوتيوب | ملاحظات |
+|---|---|---|---|---|
+| بالم هيلز | ✅ palmhillsdevelopments.com | ✅ ir.palmhillsdevelopments.com | youtube.com/user/PalmHillsDev | البيانات جوه الصفحة (Kontent.ai). وعدد المشاريع مختلف بين الصفحات: 50 و34 و29 |
+| مدينة مصر | ✅ madinetmasr.com (عربي وإنجليزي) | ✅ ir.madinetmasr.com · MASR | قناة رسمية (فوتيدج تاج سيتي) | اتستخدم في ريل قصة مدينة مصر |
+| طلعت مصطفى | ✅ talaatmoustafa.com | ✅ talaatmoustafa.com/investor-relations/ · TMGH | مش متأكد | أحسن مصدر: فيه نتايج رسمية PDF |
+| إعمار مصر | ✅ emaarmisr.com | emaarmisr.com/en/ir-reports/ · EMFD | youtube.com/@Emaaregypt | بروشورات PDF رسمية |
+| سوديك | ⚠️ sodic.com | OCDI (مفيش صفحة IR ظهرت) | youtube.com/user/SODICChannel | أغلبها ملك الدار وADQ |
+| أوراسكوم للتنمية مصر | ⚠️ orascomde.com | ORHD | — | الشركة الأم مقيدة في سويسرا |
+| حسن علام | ✅ hap.com.eg | — | قناة الهولدنج @hassanallamholding4525 | الهولدنج: hassanallam.com |
+| ماونتن فيو | ⚠️ mountainviewegypt.com | — | youtube.com/@MountainViewEGOfficial | |
+| هايد بارك | ⚠️ hydeparkdevelopments.com | — | قناة رسمية (UCow16LYIwCi7jP_-UXC-s1g) | |
+| سيتي إيدج | ✅ cityedgedevelopments.com | — | قناة رسمية (UCWJ82PawcYnjSLIKFL-21AA) | |
+| أركان بالم | ✅ arkanpalm.com | — | — | تبع بدر الدين |
+| وادي دجلة | ✅ wadidegla.com | — | — | فيه دومين تاني wadidegladevelopments.com |
+| سوما باي | ✅ somabay.com | — | — | منتجع |
+| مودون (رأس الحكمة) | ✅ modon.com | مقيدة في أبوظبي | — | ADQ: adq.ae/newsroom |
+| الديار القطرية | ✅ qataridiar.com/egypt | — | — | علم الروم، وسيتي جيت، ونيو جيزة |
+| مصر إيطاليا | ⚠️ misritaliaproperties.com | — | youtube.com/misritaliaproperties | |
+| أورا | ⚠️ oradevelopers.com أو ora-egypt.com | — | قناة Ora Egypt (UCC64a7xCOTAOzZDy-x4PPIQ) | فيه دومينين، لازم نتأكد |
+| جيتس | ⚠️ gatesdevelopments.com | — | — | |
+| إم سكويرد | ⚠️ msquaredev.com | — | — | |
+| مراكز | ⚠️ marakez.net | — | — | |
+| إل إم دي | ⚠️ lmd.com.eg | — | — | |
+| تاج مصر | ⚠️ tajmisr.com | — | — | |
+| تطوير مصر | ⚠️ tatweermisr.com | — | — | |
+| ووتر واي | ⚠️ waterway.eg | — | — | |
+| أب وايد | ⚠️ upwyde.com | — | — | |
+| لافيستا | ⚠️ lavista.com.eg أو la-vista.info | — | — | فيه دومينين |
+| الأهلي صبور | ⚠️ alahlysabbour.com | — | — | |
+| رؤية | ⚠️ royadevelopments.com | — | — | |
+| مدار | ⚠️ madaar.com (وazha.life للمشروع) | — | — | |
+| ريدي | ⚠️ reedygroup.com | — | — | |
+| إنرشيا | ⚠️ inertiaegypt.com | — | — | |
+| المراسم | ⚠️ almarasemdevelopment.com | — | — | فيه دومينات تانية |
+| نايل | ⚠️ nile-developments.com | — | — | |
+| PRE، وسنترادا، وHDP، وبيتر هوم، وكيان، والقزار، وQ Developments | ❌ | — | — | نستخدم ناوي والأخبار. وفيه أسامي بتتلخبط: PRE مش Pyramids، وHDP مش HPD، وكيان مش كمبوند بدر الدين |

@@ -1,0 +1,39 @@
+# Marketing Studio — فهرس الريلز والملفات
+
+- **الكلام (سكريبتات، ومصادر، وكود المونتاج):** هنا في الريبو، جوه `marketing-studio/`، بنفس ترتيب فولدرات اللاب.
+- **الميديا (فيديو، وصوت، وصور، وفوتيدج):** على جوجل درايف، في فولدر [Marketing Studio - Arabian Estate](https://drive.google.com/drive/folders/1d4_JRnNquXXsyvDg6V9cwwIggew3Vh7R) بنفس الترتيب.
+- **الأصل على اللاب:** `C:\Users\Ahmed Hamdy\New folder\arabian-crm\marketing-studio\` (متجاهَل في git بتاع arabian-crm). والدرايف بقى متسطّب على اللاب (`G:\My Drive\Marketing Studio - Arabian Estate`).
+- **القاعدة من 2026-12-08:** أي ريل أو سكريبت جديد، الكلام بيتحط هنا والميديا على الدرايف على طول، والفهرس ده بيتحدّث.
+
+آخر تحديث: 2026-12-08
+
+---
+
+## الريلز
+
+| # | الريل | الحالة | الفيديو النهائي (درايف) | السكريبت والمصادر (الريبو) |
+|---|---|---|---|---|
+| 1 | **قصة مدينة مصر** (83 ثانية، صوت ستّار، من 1959 لحد الساحل الشمالي 2026) | ⏳ **مستني رأي أحمد** على آخر تعديل (اتشالت "التقسيط حسب موقع الشركة"، والساحل الشمالي بدل زهو) | بالصوت: `madinet-masr-story_vo.mp4` في [فولدر الريل](https://drive.google.com/drive/folders/1EYzITWsTU0rMIIVn3qaGwy6EwITTeT35) · من غير صوت: [madinet-masr-story_silent.mp4](https://drive.google.com/file/d/1WAbmIu6tjLDuc8DKwlNhHYXQTCZ6oWtb/view) | `2026-12-08-developer-reels/madinet-masr-story/` ← `build.py`، و`sources.md` (14 معلومة رسمية + الساحل الشمالي من تقرير Q3 2026)، و`script.md` (⚠️ فيه نص الـ agent القديم، والنص النهائي في `session-notes/2026-12-08-marketing-team-social-reels.md`). الصوت: `vo3.mp3` على الدرايف |
+| 2 | **مدينة مصر، تجربة أولى** (28 ثانية، صور ثابتة) | ❌ **اترفض** ("مش عاجبني خالص")، واتعمل مكانه رقم 1 | [madinet-masr_silent.mp4](https://drive.google.com/file/d/1meZjUCqXeORu9sm5IWCJMNa90Y4qUjO4/view) | `2026-12-08-developer-reels/madinet-masr/` |
+| 3 | **ميدتاون: "تفتكر سعر الشقة دي كام؟"** (27 ثانية) | ⏳ خلص من غير صوت. مستني اشتراك ElevenLabs علشان الفويس أوفر، وفيسبوك يتفك | `midtown_silent.mp4` في [فولدر الريل](https://drive.google.com/drive/folders/1EsitaJViUd7qAdzzyEzpTNX1Mc7XKrJi) | `2026-12-08-reels/midtown/` ← `build.py`، و`script.md` (فويس أوفر). المشترك: `2026-12-08-reels/lib.py` |
+| 4 | **4 شقق في التجمع قسطها أقل من 60 ألف** (30 ثانية) | ⏳ زي رقم 3 | `under-60k_silent.mp4` في [فولدر الريل](https://drive.google.com/drive/folders/1fEDBLsdLjES6eNw7ymbvwRFlTAajinBb) | `2026-12-08-reels/under-60k/` |
+| 5 | **"مقيم في الخليج؟ 3 خطوات"** (28 ثانية) | ⏳ زي رقم 3 | `gulf_silent.mp4` في [فولدر الريل](https://drive.google.com/drive/folders/1PuqeexqK3x2NEoRVdJbVGUlGtSqSzKRM) | `2026-12-08-reels/gulf/` |
+| 6 | **ريل بوست الأسبوع الأول** (أول نسخة من ميدتاون، قبل التعديلات) | ❌ اتستبدل برقم 3 | [post3_reel.mp4](https://drive.google.com/file/d/145MIplAeRkG1Mcmyqbg79Ofkwhudrn6J/view) | `2026-12-08-week-1/posts.md`، و`preview.html` |
+| 7–16 | **ريلز المطوّرين الـ 10 الباقيين** (طلعت مصطفى، وحسن علام، وسوديك، وتطوير مصر، وماونتن فيو، وبالم هيلز، وهايد بارك، ولافيستا، وأورا، ومصر إيطاليا) | 📝 **لسه**: السكريبتات بس. لازم تتعمل تاني بمعيار قصة مدينة مصر، والأسعار تتراجع من الواتساب الأول | — | `2026-12-08-developer-reels/scripts.md` |
+
+## ملفات تانية
+- **بوستات الأسبوع الأول** (من السبت 12/12 لـ الأربع 16/12): الكلام في `2026-12-08-week-1/posts.md`، والصور في [فولدر week-1](https://drive.google.com/drive/folders/1BIFTt4j8JRWWstotk3-7Oy7bgLpO1siu). **الحالة:** مستنية النشر، وفيسبوك عليه تقييد لحد الخميس 10/12.
+- **تحليل ريلز المنافسين:** `2026-12-08-week-1/reels-analysis.md`، و`competitor-research.md`.
+- **مراجعة الأسعار:** `2026-12-08-week-1/verify-prices.md`.
+- **فوتيدج حقيقي** من قنوات المطوّرين الرسمية: [فولدر footage](https://drive.google.com/drive/folders/1RoJ-Azho8YLz9BDA1FCHx4Jdc48MYLJ1). ومصدر كل كليب في `footage/<project>/sources.tsv` هنا في الريبو.
+  - الكليبات الكويسة: تاج سيتي، وهايد بارك، وميدتاون. والضعيفة: ماونتن فيو آي سيتي، وكريك تاون.
+- **صور الريلز:** `_src/` و`src/` و`src/off/` (صور رسمية من madinetmasr.com، وصور وحداتنا من الموقع) على الدرايف.
+
+## اللي مترفعش وليه
+- **فولدرات `work/`** (حوالي 310 ميجا): ملفات وسيطة للمونتاج (مقاطع، وكابشنز `.ass`، وفريمات)، و`build.py` بيعملها تاني.
+- **فولدرات `chk/` و`chk2/` و`chk3/`:** فريمات كانت للمراجعة بس.
+- **`madinet-masr-story_vo_share.mp4`:** نسخة مضغوطة من الفيديو بالصوت اتعملت علشان تتبعت في الشات، والأصلي موجود على الدرايف.
+- **ملفات `.log`:** لوجات البيلد.
+- **الخطوط `Cairo-*.ttf`** (في `2026-12-08-reels/`): خط مجاني من Google Fonts، وبيتنزّل تاني بسهولة.
+- **مفاتيح أو باسوردات:** اتعمل فحص، ومفيش ولا ملف فيه حاجة منهم.
+- **ملحوظة عن الرفع:** أغلب الملفات اترفعت بالـ Drive connector (حده 10 ميجا للملف). والفيديوهات الكبيرة (قصة مدينة مصر، وميدتاون، والخليج، وتحت 60 ألف، و5 كليبات فوتيدج) اترفعت **بجودتها الأصلية** عن طريق Google Drive for Desktop.

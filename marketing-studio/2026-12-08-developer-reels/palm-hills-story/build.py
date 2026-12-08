@@ -69,39 +69,40 @@ TL = [
  (8.60, ['o119.jfif', 'w043.jpg']),  # 3 50 projects
  (12.48, ['o126.jpeg', 'n_palm-hills-kat_337.webp+n_the-village-ga_352.webp', 'w084.jpg']),  # 4 34 delivered
  (15.48, ['w058.jpg+n_palm-parks_11623.webp', 'w102.jpg']),  # 5 40.5M sqm
- (17.56, ['w105.jpg', 'n_palm-hills-oct_368.webp']),  # 6 region by region
- (21.84, ['o31.webp', 'n_palm-hills-oct_365.webp+n_palm-hills-oct_367.webp']),  # 7 West Cairo
- (24.20, ['o101.jpg', 'w099.jpg', 'n_palm-hills-oct_370.webp']),  # 8 PH October 2004
- (25.52, None),  # 9 Bamboo
- (26.40, ['n_palm-hills-gol_377.webp']),  # 10 Golf Views
- (27.48, ['n_palm-parks_11622.webp']),  # 11 Palm Parks
- (30.44, ['o54.png', 'n_badya_13630.webp']),  # 12 Badya
- (33.00, ['n_badya_13629.webp']),  # 13 3,000 feddan (Ahmed)
- (36.92, ['n_badya_13631.webp', 'n_badya_13636.webp']),  # 14 2,700 units
- (40.92, ['jirian_1.webp', 'jirian_2.webp']),  # 15 Jirian
- (43.20, ['jirian_3.webp']),  # 16 361 feddan
- (44.28, None),  # 17 PH One
- (45.60, ['w049.jpg']),  # 18 The Crown Extension
- (47.68, None),  # 19 Ritz-Carlton
- (48.96, ['n_palm-hills-kat_336.webp']),  # 20 East Cairo
- (51.44, ['n_palm-hills-kat_339.webp', 'n_palm-hills-kat_341.webp+n_palm-hills-kat_344.webp']),  # 21 PH Katameya 2006
- (53.00, ['n_the-village-ga_350.webp', 'n_the-village-ga_353.webp']),  # 22 Village Gate
- (56.44, ['o35.jpg', 'n_palm-hills-kat_343.webp+n_palm-hills-kat_348.webp']),  # 23 Village Gardens Katameya
- (58.36, ['o88.jpg', 'n_palm-hills-new_9867.webp']),  # 24 PH New Cairo
- (63.32, ['o124.jfif', 'w086.jpg', 'n_palm-hills-new_9868.webp', 'n_palm-hills-new_9866.webp']),  # 25 8bn financing
- (68.04, ['vdlc_1.webp', 'vdlc_3.webp']),  # 26 Village de la Capitale
- (71.00, None),  # 27 North Coast / Hacienda Bay
- (72.08, ['n_hacienda-white_421.webp']),  # 28 Hacienda White
- (75.08, None),  # 29 Hacienda West
- (77.52, ['n_hacienda-henei_8964.webp']),  # 30 Heneish
- (78.52, ['n_hacienda-blue_10568.webp']),  # 31 Blue
- (81.64, ['rh_1.webp', 'rh_3.webp']),  # 32 Ras El Hekma
- (84.40, ['rh_2.webp']),  # 33 5.65M
- (86.68, None),  # 34 4.8 km
- (89.32, None),  # 35 86%
- (91.80, ['n_palm-hills-ale_4284.webp']),  # 36 Alexandria
- (96.32, None),  # 37 Abu Dhabi
- (98.36, None),  # 38 Saadiyat
+ (21.17, ['w064.jpg', 'o49.jpg']),  # 6 Yasseen Mansour (Chairman & Group CEO)
+ (23.25, ['w105.jpg', 'n_palm-hills-oct_368.webp']),  # 7 region by region
+ (27.53, ['o31.webp', 'n_palm-hills-oct_365.webp+n_palm-hills-oct_367.webp']),  # 8 West Cairo
+ (29.89, ['o101.jpg', 'w099.jpg', 'n_palm-hills-oct_370.webp']),  # 9 PH October 2004
+ (31.21, None),  # 10 Bamboo
+ (32.09, ['n_palm-hills-gol_377.webp']),  # 11 Golf Views
+ (33.17, ['n_palm-parks_11622.webp']),  # 12 Palm Parks
+ (36.13, ['o54.png', 'n_badya_13630.webp']),  # 13 Badya
+ (38.69, ['n_badya_13629.webp']),  # 14 3,000 feddan (Ahmed)
+ (42.61, ['n_badya_13631.webp', 'n_badya_13636.webp']),  # 15 2,700 units
+ (46.61, ['jirian_1.webp', 'jirian_2.webp']),  # 16 Jirian
+ (48.89, ['jirian_3.webp']),  # 17 361 feddan
+ (49.97, None),  # 18 PH One
+ (51.29, ['w049.jpg']),  # 19 The Crown Extension
+ (53.37, None),  # 20 Ritz-Carlton
+ (54.65, ['n_palm-hills-kat_336.webp']),  # 21 East Cairo
+ (57.13, ['n_palm-hills-kat_339.webp', 'n_palm-hills-kat_341.webp+n_palm-hills-kat_344.webp']),  # 22 PH Katameya 2006
+ (58.69, ['n_the-village-ga_350.webp', 'n_the-village-ga_353.webp']),  # 23 Village Gate
+ (62.13, ['o35.jpg', 'n_palm-hills-kat_343.webp+n_palm-hills-kat_348.webp']),  # 24 Village Gardens Katameya
+ (64.05, ['o88.jpg', 'n_palm-hills-new_9867.webp']),  # 25 PH New Cairo
+ (69.01, ['o124.jfif', 'w086.jpg', 'n_palm-hills-new_9868.webp', 'n_palm-hills-new_9866.webp']),  # 26 8bn financing
+ (73.73, ['vdlc_1.webp', 'vdlc_3.webp']),  # 27 Village de la Capitale
+ (76.69, None),  # 28 North Coast / Hacienda Bay
+ (77.77, ['n_hacienda-white_421.webp']),  # 29 Hacienda White
+ (80.77, None),  # 30 Hacienda West
+ (83.21, ['n_hacienda-henei_8964.webp']),  # 31 Heneish
+ (84.21, ['n_hacienda-blue_10568.webp']),  # 32 Blue
+ (87.33, ['rh_1.webp', 'rh_3.webp']),  # 33 Ras El Hekma
+ (90.09, ['rh_2.webp']),  # 34 5.65M
+ (92.37, None),  # 35 4.8 km
+ (95.01, None),  # 36 86%
+ (97.49, ['n_palm-hills-ale_4284.webp']),  # 37 Alexandria
+ (102.01, None),  # 38 Abu Dhabi
+ (104.05, None),  # 39 Saadiyat
 ]
 T = [0.0] + [round(e / SPEED, 3) for e, _ in TL]
 ENDT = T[-1]
@@ -164,39 +165,40 @@ ev(2, big("1997", "بدأت الشركة", None, 400, 150))
 ev(3, big("50", "مشروع", None, 440, 170))
 ev(4, big("34", "مشروع اتسلّم", "وكلهم ساكنين وعايشين", 440, 150))
 ev(5, big("40.5", "مليون متر أرض", None, 400, 140))
-ev(6, L(Wh, 140, "تعالى نلف") + NL + L(R, 190, "منطقة منطقة"))
-ev(7, region("غرب القاهرة", "كلهم ساكنين وعايشين"))
-ev(8, proj("بالم هيلز أكتوبر") + NL + L(Wh, 200, RLM + "2004"))
-ev(9, proj("بامبو"))
-ev(10, proj("جولف فيوز"))
-ev(11, proj("بالم باركس"))
-ev(12, L(Wh, 120, "أكبر مشروع ليها") + NL + L(R, 260, "بادية"))
-ev(13, big("3,000", "فدان", "في قلب أكتوبر الجديدة", 380, 160))
-ev(14, big("+2,700", "وحدة", "في أول مرحلة بس", 320, 160))
-ev(15, L(Wh, 110, "الجديد في الغرب") + NL + proj("چيريان", "على فرع من النيل"))
-ev(16, big("361", "فدان", "الشيخ زايد الجديدة", 420, 170))
-ev(17, L(Wh, 110, "الجديد في الغرب") + NL + proj("بالم هيلز وان"))
-ev(18, proj("ذا كراون إكستنشن", None, 160))
-ev(19, proj("ريتز كارلتون", "مع ماريوت"))
-ev(20, region("شرق القاهرة"))
-ev(21, proj("بالم هيلز القطامية", None, 160) + NL + L(Wh, 200, RLM + "2006"))
-ev(22, proj("فيليدج جيت"))
-ev(23, proj("فيليدج جاردنز", "القطامية") + NL + L(Wh, 100, "وكلهم ساكنين وعايشين"))
-ev(24, proj("بالم هيلز", "القاهرة الجديدة"))
-ev(25, big("8", "مليار جنيه تمويل", "بنك مصر والبنك الأهلي، 2026", 440, 140))
-ev(26, L(Wh, 110, "أجدد مشروع في الشرق") + NL + proj("فيليج دي لا كابيتال", "العاصمة الإدارية", 150))
-ev(27, region("الساحل الشمالي") + NL + L(Wh, 110, "هاسيندا باي " + RLM + "2007"))
-ev(28, proj("هاسيندا وايت"))
-ev(29, proj("هاسيندا ويست") + NL + L(Wh, 100, "وكلهم ساكنين وعايشين"))
-ev(30, L(Wh, 110, "الجديد في الساحل") + NL + proj("هاسيندا سيدي حنيش", None, 160))
-ev(31, proj("هاسيندا بلو"))
-ev(32, proj("هاسيندا راس الحكمة", "مع ميران هيلز", 160))
-ev(33, big("5.65", "مليون متر", "هاسيندا راس الحكمة", 400, 150))
-ev(34, big("4.8", "كيلو بحر", None, 420, 160))
-ev(35, big("86%", "مساحات خضرا", None, 400, 150))
-ev(36, region("إسكندرية", "بالم هيلز إسكندرية"))
-ev(37, L(Wh, 120, "وبرّه مصر كمان") + NL + L(R, 230, "أبوظبي") + NL + big("1.87", "مليون متر أرض", None, 260, 120))
-ev(38, L(Wh, 130, "جنب جزيرة") + NL + L(R, 220, "السعديات"))
+ev(6, L(Wh, 110, "والنهارده بيقودها") + NL + L(R, 190, "ياسين منصور") + NL + L(Wh, 84, "رئيس مجلس الادارة") + NL + L(Wh, 84, "والرئيس التنفيذي للمجموعة"))
+ev(7, L(Wh, 140, "تعالى نلف") + NL + L(R, 190, "منطقة منطقة"))
+ev(8, region("غرب القاهرة", "كلهم ساكنين وعايشين"))
+ev(9, proj("بالم هيلز أكتوبر") + NL + L(Wh, 200, RLM + "2004"))
+ev(10, proj("بامبو"))
+ev(11, proj("جولف فيوز"))
+ev(12, proj("بالم باركس"))
+ev(13, L(Wh, 120, "أكبر مشروع ليها") + NL + L(R, 260, "بادية"))
+ev(14, big("3,000", "فدان", "في قلب أكتوبر الجديدة", 380, 160))
+ev(15, big("+2,700", "وحدة", "في أول مرحلة بس", 320, 160))
+ev(16, L(Wh, 110, "الجديد في الغرب") + NL + proj("چيريان", "على فرع من النيل"))
+ev(17, big("361", "فدان", "الشيخ زايد الجديدة", 420, 170))
+ev(18, L(Wh, 110, "الجديد في الغرب") + NL + proj("بالم هيلز وان"))
+ev(19, proj("ذا كراون إكستنشن", None, 160))
+ev(20, proj("ريتز كارلتون", "مع ماريوت"))
+ev(21, region("شرق القاهرة"))
+ev(22, proj("بالم هيلز القطامية", None, 160) + NL + L(Wh, 200, RLM + "2006"))
+ev(23, proj("فيليدج جيت"))
+ev(24, proj("فيليدج جاردنز", "القطامية") + NL + L(Wh, 100, "وكلهم ساكنين وعايشين"))
+ev(25, proj("بالم هيلز", "القاهرة الجديدة"))
+ev(26, big("8", "مليار جنيه تمويل", "بنك مصر والبنك الأهلي، 2026", 440, 140))
+ev(27, L(Wh, 110, "أجدد مشروع في الشرق") + NL + proj("فيليج دي لا كابيتال", "العاصمة الإدارية", 150))
+ev(28, region("الساحل الشمالي") + NL + L(Wh, 110, "هاسيندا باي " + RLM + "2007"))
+ev(29, proj("هاسيندا وايت"))
+ev(30, proj("هاسيندا ويست") + NL + L(Wh, 100, "وكلهم ساكنين وعايشين"))
+ev(31, L(Wh, 110, "الجديد في الساحل") + NL + proj("هاسيندا سيدي حنيش", None, 160))
+ev(32, proj("هاسيندا بلو"))
+ev(33, proj("هاسيندا راس الحكمة", "مع ميران هيلز", 160))
+ev(34, big("5.65", "مليون متر", "هاسيندا راس الحكمة", 400, 150))
+ev(35, big("4.8", "كيلو بحر", None, 420, 160))
+ev(36, big("86%", "مساحات خضرا", None, 400, 150))
+ev(37, region("إسكندرية", "بالم هيلز إسكندرية"))
+ev(38, L(Wh, 120, "وبرّه مصر كمان") + NL + L(R, 230, "أبوظبي") + NL + big("1.87", "مليون متر أرض", None, 260, 120))
+ev(39, L(Wh, 130, "جنب جزيرة") + NL + L(R, 220, "السعديات"))
 open("cap.ass", "w", encoding="utf-8").write(a)
 
 sil = os.path.join(W, f"{NAME}_silent.mp4")

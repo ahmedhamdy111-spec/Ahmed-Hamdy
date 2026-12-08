@@ -90,18 +90,18 @@ TL = [
  (58.12, ['o88.jpg', 'n_palm-hills-new_9867.webp']),  # 24 PH New Cairo
  (63.32, ['o124.jfif', 'w086.jpg', 'n_palm-hills-new_9868.webp', 'n_palm-hills-new_9866.webp']),  # 25 8bn financing
  (67.88, ['vdlc_1.webp', 'vdlc_3.webp']),  # 26 Village de la Capitale
- (70.92, None),  # 27 North Coast / Hacienda Bay
- (71.96, ['n_hacienda-white_421.webp']),  # 28 Hacienda White
- (74.44, None),  # 29 Hacienda West
- (76.92, ['n_hacienda-henei_8964.webp']),  # 30 Heneish
- (77.96, ['n_hacienda-blue_10568.webp']),  # 31 Blue
- (81.00, ['rh_1.webp', 'rh_3.webp']),  # 32 Ras El Hekma
- (83.96, ['rh_2.webp']),  # 33 5.65M
- (86.28, None),  # 34 4.8 km
- (88.92, None),  # 35 86%
- (91.36, ['n_palm-hills-ale_4284.webp']),  # 36 Alexandria
- (96.08, None),  # 37 Abu Dhabi
- (98.30, None),  # 38 Saadiyat
+ (71.44, None),  # 27 North Coast / Hacienda Bay
+ (72.56, ['n_hacienda-white_421.webp']),  # 28 Hacienda White
+ (75.78, None),  # 29 Hacienda West
+ (78.26, ['n_hacienda-henei_8964.webp']),  # 30 Heneish
+ (79.30, ['n_hacienda-blue_10568.webp']),  # 31 Blue
+ (82.34, ['rh_1.webp', 'rh_3.webp']),  # 32 Ras El Hekma
+ (85.30, ['rh_2.webp']),  # 33 5.65M
+ (87.62, None),  # 34 4.8 km
+ (90.26, None),  # 35 86%
+ (92.70, ['n_palm-hills-ale_4284.webp']),  # 36 Alexandria
+ (97.42, None),  # 37 Abu Dhabi
+ (99.64, None),  # 38 Saadiyat
 ]
 T = [0.0] + [round(e / SPEED, 3) for e, _ in TL]
 ENDT = T[-1]
@@ -187,7 +187,7 @@ ev(25, big("8", "مليار جنيه تمويل", "بنك مصر والبنك ا
 ev(26, L(Wh, 110, "أجدد مشروع في الشرق") + NL + proj("فيليج دي لا كابيتال", "العاصمة الإدارية", 150))
 ev(27, region("الساحل الشمالي") + NL + L(Wh, 110, "هاسيندا باي " + RLM + "2007"))
 ev(28, proj("هاسيندا وايت"))
-ev(29, proj("هاسيندا ويست") + NL + L(Wh, 100, "وكلهم مسكونين"))
+ev(29, proj("هاسيندا ويست") + NL + L(Wh, 100, "وكلهم ساكنة وعايشة"))
 ev(30, L(Wh, 110, "الجديد في الساحل") + NL + proj("هاسيندا سيدي حنيش", None, 160))
 ev(31, proj("هاسيندا بلو"))
 ev(32, proj("هاسيندا راس الحكمة", "مع ميران هيلز", 160))

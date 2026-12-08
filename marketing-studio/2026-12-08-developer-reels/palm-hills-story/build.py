@@ -63,45 +63,45 @@ def black(out, dur):
 
 # ---------- timeline: (raw end time, image or None for black) ----------
 TL = [
- (3.05, ['o23.jpg', 'n_palm-hills-gol_376.webp']),  # 0 hook
+ (3.13, ['o23.jpg', 'n_palm-hills-gol_376.webp']),  # 0 hook
  (5.04, ['o103.jpg', 'w037.jpg']),  # 1 20,000
- (6.92, ['o104.jpg', 'n_palm-hills-oct_371.webp']),  # 2 1997
- (8.68, ['o119.jfif', 'w043.jpg']),  # 3 50 projects
- (11.80, ['o126.jpeg', 'n_palm-hills-kat_337.webp+n_the-village-ga_352.webp', 'w084.jpg']),  # 4 34 delivered
- (14.84, ['w058.jpg+n_palm-parks_11623.webp', 'w102.jpg']),  # 5 40.5M sqm
- (17.00, ['w105.jpg', 'n_palm-hills-oct_368.webp']),  # 6 region by region
- (20.96, ['o31.webp', 'n_palm-hills-oct_365.webp+n_palm-hills-oct_367.webp']),  # 7 West Cairo
- (23.40, ['o101.jpg', 'w099.jpg', 'n_palm-hills-oct_370.webp']),  # 8 PH October 2004
- (24.80, None),  # 9 Bamboo
- (25.68, ['n_palm-hills-gol_377.webp']),  # 10 Golf Views
- (26.76, ['n_palm-parks_11622.webp']),  # 11 Palm Parks
- (29.80, ['o54.png', 'n_badya_13630.webp']),  # 12 Badya
- (32.44, ['n_badya_13629.webp']),  # 13 3,000 feddan (Ahmed)
- (36.44, ['n_badya_13631.webp', 'n_badya_13636.webp']),  # 14 2,700 units
- (40.52, ['jirian_1.webp', 'jirian_2.webp']),  # 15 Jirian
- (42.84, ['jirian_3.webp']),  # 16 361 feddan
- (44.00, None),  # 17 PH One
- (45.36, ['w049.jpg']),  # 18 The Crown Extension
- (47.36, None),  # 19 Ritz-Carlton
- (48.68, ['n_palm-hills-kat_336.webp']),  # 20 East Cairo
- (51.08, ['n_palm-hills-kat_339.webp', 'n_palm-hills-kat_341.webp+n_palm-hills-kat_344.webp']),  # 21 PH Katameya 2006
- (52.68, ['n_the-village-ga_350.webp', 'n_the-village-ga_353.webp']),  # 22 Village Gate
- (56.28, ['o35.jpg', 'n_palm-hills-kat_343.webp+n_palm-hills-kat_348.webp']),  # 23 Village Gardens Katameya
- (58.12, ['o88.jpg', 'n_palm-hills-new_9867.webp']),  # 24 PH New Cairo
+ (6.84, ['o104.jpg', 'n_palm-hills-oct_371.webp']),  # 2 1997
+ (8.60, ['o119.jfif', 'w043.jpg']),  # 3 50 projects
+ (12.48, ['o126.jpeg', 'n_palm-hills-kat_337.webp+n_the-village-ga_352.webp', 'w084.jpg']),  # 4 34 delivered
+ (15.48, ['w058.jpg+n_palm-parks_11623.webp', 'w102.jpg']),  # 5 40.5M sqm
+ (17.56, ['w105.jpg', 'n_palm-hills-oct_368.webp']),  # 6 region by region
+ (21.84, ['o31.webp', 'n_palm-hills-oct_365.webp+n_palm-hills-oct_367.webp']),  # 7 West Cairo
+ (24.20, ['o101.jpg', 'w099.jpg', 'n_palm-hills-oct_370.webp']),  # 8 PH October 2004
+ (25.52, None),  # 9 Bamboo
+ (26.40, ['n_palm-hills-gol_377.webp']),  # 10 Golf Views
+ (27.48, ['n_palm-parks_11622.webp']),  # 11 Palm Parks
+ (30.44, ['o54.png', 'n_badya_13630.webp']),  # 12 Badya
+ (33.00, ['n_badya_13629.webp']),  # 13 3,000 feddan (Ahmed)
+ (36.92, ['n_badya_13631.webp', 'n_badya_13636.webp']),  # 14 2,700 units
+ (40.92, ['jirian_1.webp', 'jirian_2.webp']),  # 15 Jirian
+ (43.20, ['jirian_3.webp']),  # 16 361 feddan
+ (44.28, None),  # 17 PH One
+ (45.60, ['w049.jpg']),  # 18 The Crown Extension
+ (47.68, None),  # 19 Ritz-Carlton
+ (48.96, ['n_palm-hills-kat_336.webp']),  # 20 East Cairo
+ (51.44, ['n_palm-hills-kat_339.webp', 'n_palm-hills-kat_341.webp+n_palm-hills-kat_344.webp']),  # 21 PH Katameya 2006
+ (53.00, ['n_the-village-ga_350.webp', 'n_the-village-ga_353.webp']),  # 22 Village Gate
+ (56.44, ['o35.jpg', 'n_palm-hills-kat_343.webp+n_palm-hills-kat_348.webp']),  # 23 Village Gardens Katameya
+ (58.36, ['o88.jpg', 'n_palm-hills-new_9867.webp']),  # 24 PH New Cairo
  (63.32, ['o124.jfif', 'w086.jpg', 'n_palm-hills-new_9868.webp', 'n_palm-hills-new_9866.webp']),  # 25 8bn financing
- (67.88, ['vdlc_1.webp', 'vdlc_3.webp']),  # 26 Village de la Capitale
- (71.44, None),  # 27 North Coast / Hacienda Bay
- (72.56, ['n_hacienda-white_421.webp']),  # 28 Hacienda White
- (75.78, None),  # 29 Hacienda West
- (78.26, ['n_hacienda-henei_8964.webp']),  # 30 Heneish
- (79.30, ['n_hacienda-blue_10568.webp']),  # 31 Blue
- (82.34, ['rh_1.webp', 'rh_3.webp']),  # 32 Ras El Hekma
- (85.30, ['rh_2.webp']),  # 33 5.65M
- (87.62, None),  # 34 4.8 km
- (90.26, None),  # 35 86%
- (92.70, ['n_palm-hills-ale_4284.webp']),  # 36 Alexandria
- (97.42, None),  # 37 Abu Dhabi
- (99.64, None),  # 38 Saadiyat
+ (68.04, ['vdlc_1.webp', 'vdlc_3.webp']),  # 26 Village de la Capitale
+ (71.00, None),  # 27 North Coast / Hacienda Bay
+ (72.08, ['n_hacienda-white_421.webp']),  # 28 Hacienda White
+ (75.08, None),  # 29 Hacienda West
+ (77.52, ['n_hacienda-henei_8964.webp']),  # 30 Heneish
+ (78.52, ['n_hacienda-blue_10568.webp']),  # 31 Blue
+ (81.64, ['rh_1.webp', 'rh_3.webp']),  # 32 Ras El Hekma
+ (84.40, ['rh_2.webp']),  # 33 5.65M
+ (86.68, None),  # 34 4.8 km
+ (89.32, None),  # 35 86%
+ (91.80, ['n_palm-hills-ale_4284.webp']),  # 36 Alexandria
+ (96.32, None),  # 37 Abu Dhabi
+ (98.36, None),  # 38 Saadiyat
 ]
 T = [0.0] + [round(e / SPEED, 3) for e, _ in TL]
 ENDT = T[-1]
@@ -162,10 +162,10 @@ ev(0, L(R, 420, "؟") + NL + L(Wh, 140, "بالم هيلز سلّمت") + NL + L
 ev(1, big("20,000", "وحدة اتسلّمت", "حسب علاقات المستثمرين بالشركة", 300, 140))
 ev(2, big("1997", "بدأت الشركة", None, 400, 150))
 ev(3, big("50", "مشروع", None, 440, 170))
-ev(4, big("34", "مشروع اتسلّم", "والناس ساكنة فيهم", 440, 150))
+ev(4, big("34", "مشروع اتسلّم", "وكلهم ساكنين وعايشين", 440, 150))
 ev(5, big("40.5", "مليون متر أرض", None, 400, 140))
 ev(6, L(Wh, 140, "تعالى نلف") + NL + L(R, 190, "منطقة منطقة"))
-ev(7, region("غرب القاهرة", "مشاريع ناسها ساكنة فيها"))
+ev(7, region("غرب القاهرة", "كلهم ساكنين وعايشين"))
 ev(8, proj("بالم هيلز أكتوبر") + NL + L(Wh, 200, RLM + "2004"))
 ev(9, proj("بامبو"))
 ev(10, proj("جولف فيوز"))
@@ -181,13 +181,13 @@ ev(19, proj("ريتز كارلتون", "مع ماريوت"))
 ev(20, region("شرق القاهرة"))
 ev(21, proj("بالم هيلز القطامية", None, 160) + NL + L(Wh, 200, RLM + "2006"))
 ev(22, proj("فيليدج جيت"))
-ev(23, proj("فيليدج جاردنز", "القطامية") + NL + L(Wh, 100, "ناسهم ساكنين فيهم"))
+ev(23, proj("فيليدج جاردنز", "القطامية") + NL + L(Wh, 100, "وكلهم ساكنين وعايشين"))
 ev(24, proj("بالم هيلز", "القاهرة الجديدة"))
 ev(25, big("8", "مليار جنيه تمويل", "بنك مصر والبنك الأهلي، 2026", 440, 140))
 ev(26, L(Wh, 110, "أجدد مشروع في الشرق") + NL + proj("فيليج دي لا كابيتال", "العاصمة الإدارية", 150))
 ev(27, region("الساحل الشمالي") + NL + L(Wh, 110, "هاسيندا باي " + RLM + "2007"))
 ev(28, proj("هاسيندا وايت"))
-ev(29, proj("هاسيندا ويست") + NL + L(Wh, 100, "وكلهم ساكنة وعايشة"))
+ev(29, proj("هاسيندا ويست") + NL + L(Wh, 100, "وكلهم ساكنين وعايشين"))
 ev(30, L(Wh, 110, "الجديد في الساحل") + NL + proj("هاسيندا سيدي حنيش", None, 160))
 ev(31, proj("هاسيندا بلو"))
 ev(32, proj("هاسيندا راس الحكمة", "مع ميران هيلز", 160))

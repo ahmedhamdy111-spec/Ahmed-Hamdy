@@ -3,7 +3,7 @@ Image rule (Ahmed 2026-12-08): real photos of the project itself only; no render
 Needs work/ to hold: vo_raw.mp3 (Sattar, ElevenLabs), Cairo-*.ttf, logo-light.png, and src/ images
 (official palmhillsdevelopments.com images = o<N>.*, our web_public_listings photos = <project>_<n>.webp).
 Voice is sped up x1.1 (v2 voice raw 99.9s -> 90.8s); the timeline below is in RAW voice seconds (ElevenLabs Scribe word times)."""
-import os, sys, subprocess
+import os, re, sys, subprocess
 from PIL import Image, ImageFilter
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.join(HERE, "..", "..", "2026-12-08-reels"))
@@ -126,6 +126,7 @@ a = ASS_HEAD.replace("70,70,", "80,80,")
 def ev(i, text):
     global a
     t0 = T[i] + 0.05; t1 = T[i + 1]
+    text = re.sub("[\u064B-\u0652]", "", text)   # no tashkeel on screen: Cairo places shadda badly
     pos = house_pos(PB[i]) if i in PB else ""
     a += dlg(t0, t1 - 0.05, "Mid", text, extra=pos + push(t1 - t0))
 def big(num, label, note=None, nsize=380, lsize=140):

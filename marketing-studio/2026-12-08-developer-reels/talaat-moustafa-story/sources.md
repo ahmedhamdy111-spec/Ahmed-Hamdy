@@ -237,3 +237,70 @@
 **قديمة، لايف:** rabwa_tmg_01 (جولف وبحيرة جوي)، rabwa_tmg_02_club (حمام سباحة النادي). ⚠️ صورة نادي الرحاب (rehab_tmg_02_club) كانت نفس المشهد تقريبًا بس في ملف تاني، فشيلناها، ونسبة الصورة لأنهي نادي مش مؤكدة. mayfair_tmg_01 (جوي)، mayfair_tmg_02_club، virginia_tmg_01 (لاجون وشاطئ، فيها ستايلنج).
 **تانية:** clubs_tmg_01_header (لايف، نادي وبحيرة من فوق، المشروع مش محدد)، clubs_tmg_02_mmph22 (لايف، تدريب كورة أطفال)، news_tmg_01_lakevillas (بحيرة ونافورة، ومكان Lake Villas مش مذكور)، home_tmg_01 لـ 03 (ريندر).
 **اتشالت (في `work/dropped/`):** لوجوهات (celia_nawy_3636، madinaty_nawy_3685/3686، privado_nawy_3657، southmed_nawy_g01)، وصورة ستوك (noor_tmg_09_whatsapp)، وصور برة المشروعات (clubs veszprem وliverpool)، ونسخ مكررة (madinaty_nawy_3682، madinaty_tmg_19/27/29، southmed_tmg_06/07، privado_tmg_06، noor_tmg_07/08، rehab_tmg_02_club).
+
+## 4) صور إضافية من مصادر تانية (41 ملف جديد في `work/src/`، والكونتاكت شيت في `work/contact_sheet_new_01.jpg` و`_02.jpg`)
+
+> صور Commons رخصتها مكتوبة جنب كل صورة. لو اتنشرت، لازم الكريدت (اسم المصور + الرخصة) يتكتب في الكابشن أو الوصف. ونفس الكلام لـ CC BY-SA: أي تعديل على الصورة بيتنشر بنفس الرخصة.
+> صور Nawy (ليستنج وكمبوند) وصور الموقع الرسمي: حقوقها لأصحابها، ومفيش رخصة مفتوحة.
+
+### نور سيتي (حدائق العاصمة)، صور حقيقية من إعلانات ريسيل على Nawy (صور الملاك)
+⚠️ الصور دي متاخدة من إعلانات بيع على Nawy، ومش متوثقة رسميًا إنها من نور. اخترت بس اللي شكل العمارات فيها زي تصميم نور (أبيض وحجر رمادي). شيلت صور من نفس الإعلانات كان باين إنها من كمبوند تاني (مباني بيج زي مدينتي، وعمارات غامقة).
+- noor_nawylisting_01.jpg → نور → https://www.nawy.com/compound/622-noor-capital-gardens/property/104106-apartment-for-sale-in-noor-capital-gardens-with-3-bedrooms-in-new-capital-gardens-by-talaat-moustafa-group-tmg-holding → عمارة سكنية متشطبة من تحت، وحواليها شجر صغير.
+- noor_nawylisting_02.jpeg → نور → https://www.nawy.com/compound/622-noor-capital-gardens/property/118436-townhouse-for-sale-in-noor-capital-gardens-with-3-bedrooms-in-new-capital-gardens-by-talaat-moustafa-group-tmg-holding → تاون هاوس لسه تحت الإنشاء، وقدامه سور موقع ورمل.
+- noor_nawylisting_03.jpg → نور → https://www.nawy.com/compound/622-noor-capital-gardens/property/119771-apartment-for-sale-in-noor-capital-gardens-with-2-bedrooms-in-new-capital-gardens-by-talaat-moustafa-group-tmg-holding → مطبخ شقة متشطبة ومسكونة. فيها حاجات شخصية، فما تتعرضش قريب.
+- noor_nawylisting_04 لـ 08.jpg → نور → نفس إعلان 119771 → عمارات متشطبة بالبلكونات، ولاندسكيب مزروع جديد. صورة 05 فيها عمارات كتير جنب بعض. ⚠️ الإعلان كاتب إن الاستلام 1/2029، فالصور غالبًا من مرحلة اتسلمت قبل كده، ومش من الوحدة نفسها.
+
+### الربوة (الشيخ زايد)، Nawy
+- rabwa_nawy_1202.webp → الربوة → https://www.nawy.com/compound/212-al-rabwa → فيلات بسقف قرميد أحمر قدام بحيرة ونجيلة (عرضها 1000 بس، بانوراما رفيعة).
+- rabwa_nawy_1203.webp → الربوة → نفس الصفحة → نجيلة واسعة ونخل، والفيلات ورا.
+- rabwa_nawy_1204.webp → الربوة → نفس الصفحة → فيلا بالليل والنخل منوّر.
+
+### الرحاب
+- rehab_commons_01.jpg → الرحاب → https://commons.wikimedia.org/wiki/File:ALrehab1.JPG → CC BY-SA 3.0، Lollylolly78 → فيلات ونجيلة.
+- rehab_commons_02.jpg → الرحاب → https://commons.wikimedia.org/wiki/File:Foodcourt_alrehab.jpg → CC BY-SA 3.0، Lollylolly78 → ممشى الفود كورت (صورة 2007).
+- rehab_commons_03.jpg → الرحاب → https://commons.wikimedia.org/wiki/File:Panoramarehab.jpg → CC BY-SA 3.0، JasmineElias → بانوراما الفود كورت والنافورة (رفيعة 1920×485).
+- rehab_commons_04.jpg → الرحاب → https://commons.wikimedia.org/wiki/File:Redmosque_alrehab.jpg → CC BY-SA 3.0، Lollylolly78 → «المسجد الأحمر» والجنينة.
+- rehab_commons_05.jpg → الرحاب → https://commons.wikimedia.org/wiki/File:The_beautiful_gardens_of_the_city_of_Al_Rehab,_Cairo.jpg → CC BY-SA 4.0، Callmemisterradar → جنينة بين العمارات (طولية).
+- rehab_commons_06.jpg → الرحاب → https://commons.wikimedia.org/wiki/File:عمارات_في_الرحاب.jpg → CC0، ديفيد عادل وهبة خليل 2 → عمارات سكنية من شباك (طولية، جودتها متوسطة).
+- rehab_commons_07.jpg → الرحاب → https://commons.wikimedia.org/wiki/File:احتفالات_السنة_الجديدة_في_مدينة_الرحاب_01.jpg → CC0، نفس المصور → بوابة دخول متزينة لراس السنة، وعربيات داخلة.
+- rehab_commons_08.jpg → الرحاب → …_03.jpg (نفس التصنيف) → CC0 → دوران فيه شجرة كريسماس.
+- rehab_commons_09.jpg → الرحاب → …_02.jpg → CC0 → مجسم «2019 Happy New Year».
+- rehab_nawy_7245_eden.webp → الرحاب → https://www.nawy.com/compound/645-el-rehab (صورة مرحلة EDEN على Nawy) → صورة حقيقية من فوق لساحة نافورات ومول ومسجد في الرحاب. ⚠️ Nawy حاططها على مرحلة Eden، بس اللي فيها مكان مبني وموجود فعلًا.
+- rehab_tmgmedia_01_gateway.jpg → الرحاب (Gateway) → مكتبة صور الموقع الرسمي، ملف `wp-content/uploads/2023/10/Gateway-Thumbnail.jpg` → جيتواي مول من زاوية غير اللي في rehab_tmg_07، وقت المغرب والنافورة شغالة.
+
+### مدينتي
+- madinaty_commons_01.jpg → مدينتي → https://commons.wikimedia.org/wiki/File:Madinaty.JPG → CC BY-SA 4.0، Faris El-Gwely → مدينتي من الطيارة، وقت ما كانت لسه بتتبني (2012).
+- madinaty_commons_02.jpg → مدينتي → https://commons.wikimedia.org/wiki/File:Madinaty_Group_112.jpg → CC0، karimelmasry³ → منظر من بلكونة في جروب 112: عمارات وجنينة.
+- madinaty_commons_03.jpg → مدينتي → https://commons.wikimedia.org/wiki/File:Open_air_mall_,_Madinaty.jpg → CC BY-SA 4.0، Wikijan1234 → بحيرة وجنينة أوبن إير مول.
+- madinaty_tmgmedia_01_allseasons.jpg → مدينتي (All Seasons Park) → الموقع الرسمي `2023/10/All-Seasons-Thumbnail-scaled.jpg` → المباني والنجيلة، من زاوية غير اللي في madinaty_tmg_37.
+
+### فور سيزونز نايل بلازا (جاردن سيتي)
+- fs-nileplaza_commons_01.jpg → https://commons.wikimedia.org/wiki/File:Cairo_-_Garden_City_-_Four_Seasons_Hotel_from_the_Nile.JPG → CC BY-SA 4.0، Daniel Mayer → الفندق من النيل وقت المغرب.
+- fs-nileplaza_commons_02.jpg / 03.jpg → https://commons.wikimedia.org/wiki/File:Four_Seasons_Hotel_in_Cairo.JPG و …_2.JPG → CC BY-SA 4.0، MusikAnimal → واجهة الفندق كاملة (02 من الكورنيش، و03 من النيل).
+- fs-nileplaza_commons_04.jpg → https://commons.wikimedia.org/wiki/File:CairoHotelsAtNight.jpg → CC BY-SA 3.0، Roland Unger → فور سيزونز وجراند حياة بالليل (800 بكسل بس).
+- fs-nileplaza_commons_05.jpg → https://commons.wikimedia.org/wiki/File:فندق_الفور_سيزون_بجاردن_سيتي.jpg → CC BY-SA 4.0، Heba otefy → الفندق والنيل وفلوكة (طولية).
+
+### فور سيزونز إسكندرية (سان ستيفانو جراند بلازا)
+- fs-sanstefano_commons_01.jpg → https://commons.wikimedia.org/wiki/File:2_Four_Seasons_Hotel_San_Stefano,_Alexandria.jpg → CC BY-SA 4.0، Heba GadALLAH → البرجين والممر من تحت.
+- fs-sanstefano_commons_02.jpg → https://commons.wikimedia.org/wiki/File:Alexandria_sea_and_the_four_seasons_hotel.jpg → CC BY-SA 4.0، Eimy Eldeeb → البحر والفندق من جليم.
+- fs-sanstefano_commons_04.jpg → https://commons.wikimedia.org/wiki/File:San_Stefano_Grand_Plaza,_Alexandria,_Egypt.jpg → CC BY 2.0، Sowr → المجمع كله من البحر.
+- fs-sanstefano_commons_05.jpg → https://commons.wikimedia.org/wiki/File:San_Stefano_Grand_Plaza.JPG → CC BY-SA 3.0، TheEgyptian → المجمع من بعيد والموج قدامه.
+- fs-sanstefano_commons_06.jpg → https://commons.wikimedia.org/wiki/File:سان_ستيفانو_San_Stifano.jpg → CC BY-SA 4.0، Ahmed Hesham Medo → المجمع بالليل ومنوّر.
+- fs-sanstefano_commons_07.jpg → https://commons.wikimedia.org/wiki/File:سان_ستيفانو_جراند_بلازا.jpg → CC BY-SA 4.0، Ahmed Ezzeldien → البرج الإزاز والكريسنت من تحت.
+- fs-sanstefano_commons_08.jpg → https://commons.wikimedia.org/wiki/File:Alexandria,_Egypt_(26543517029).jpg → CC BY 2.0، ASaber91 → بانوراما الكورنيش والمجمع (رفيعة).
+- fs-sanstefano_commons_09.jpg → https://commons.wikimedia.org/wiki/File:Four_Seasons_Hotel_San_Stefano,_Alexandria.jpg → CC BY-SA 4.0، Heba GadALLAH → الكريسنت من الساحة اللي جوه (960 بكسل).
+- fs-sanstefano_commons_10.jpg → https://commons.wikimedia.org/wiki/File:San_Stefano_grand_plaza.jpg → CC BY-SA 3.0، Amr Fayez / TheEgyptian → الأبراج من الكورنيش، صورة 2006 (960 بكسل).
+
+### بنان (الرياض)
+- banan_tmgmedia_01_model.jpg → بنان → الموقع الرسمي `2023/10/News-1-scaled.jpg` (خبر الاتفاقية مع NHC: https://talaatmoustafa.com/tmg-to-cooperate-with-nhc-in-riyadh/) → صورة حقيقية لماكيت بنان في جناح TMG في معرض، والزوار حواليه. مفيش صور موقع حقيقية.
+
+### اتشال (في `work/dropped/`)
+- fs-nileplaza_commons_x1/x2: صور من بعيد وفيها جراند حياة، والفور سيزونز مش واضح.
+- fs-sanstefano_commons_x1: أبراج في شارع، ومش أكيد إنها المجمع.
+- era8694_tmgmedia_01_beach.jpg: صورة من التايملاين بتاع TMG لفترة 1985–1994. شاليهات على البحر، غالبًا فيرجينيا بيتش، بس الموقع ما سمّاش المشروع.
+- ما اتنزلتش: لوجو الرحاب (Nawy 3763)، وصورة فيرجينيا من Nawy (نفس virginia_tmg_01)، وريندر بنان (655 بكسل)، وكل صور ليستنج ساوث ميد على Nawy (حوالي 1000 صورة، كلها ريندر أو AI)، وصور Commons مش من المشروعات («مدينتي» في المغرب والجزائر، ولافتة باصات، ومدفع رمضان، وأديداس، وسيلفي).
+
+### اللي لسه ناقص
+- **سيليا:** ملقتش ولا صورة حقيقية جديدة. مفيش ليستنج ليها على Nawy، ومفيش حاجة على Commons.
+- **ماي فير، فيرجينيا، ساوث ميد، جود/يمال (مسقط)، مشروع العراق، كمبنسكي، فور سيزونز شرم:** مفيش أي صورة جديدة حقيقية من المصادر اللي متاحة.
+- Property Finder (AWS WAF challenge)، وAqarmap (CloudFront 403)، وfourseasons.com (Akamai 403): التلاتة بيرفضوا الطلب من عندهم، مش من البروكسي. صور الليستنج بتاعتهم (أهم مصدر لسيليا ونور) محتاجة متصفح حقيقي.

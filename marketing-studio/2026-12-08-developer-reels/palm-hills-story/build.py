@@ -8,7 +8,7 @@ from PIL import Image, ImageFilter
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.join(HERE, "..", "..", "2026-12-08-reels"))
 import lib
-from lib import run, kb, ASS_HEAD, dlg, mux_voice
+from lib import run, kb, ASS_HEAD, dlg, mux_voice, house_frame, house_pos, house_black
 CHROME = "/opt/pw-browsers/chromium" if os.path.exists("/opt/pw-browsers/chromium") else lib.CHROME
 NAME, SPEED = "palm-hills-story", 1.1
 W = os.path.join(HERE, "work"); SRC = os.path.join(W, "src")
@@ -102,27 +102,20 @@ TL = [
 ]
 T = [0.0] + [round(e / SPEED, 3) for e, _ in TL]
 ENDT = T[-1]
-segs = []
+segs = []; PB = {}   # house style: black background, photo band on top, text under it
 for i, (_, img) in enumerate(TL):
     d = round(T[i + 1] - T[i], 3); out = f"seg_{i}.mp4"
-    if img is None: black(out, d)
+    if img is None: house_black(out, d)
     else:
-        png = f"f_{i}.png"; frame(img, png, 0.25 if i == 0 else (0.85 if i == 5 else 0.5)); kb(png, out, d, zin=(i % 2 == 0))
+        png = f"f_{i}.png"; PB[i] = house_frame(os.path.join(SRC, img), png); kb(png, out, d, zin=(i % 2 == 0))
     segs.append(out)
 kb(os.path.join(W, "endcard.png"), "seg_end.mp4", round(TOTAL - ENDT, 3), zin=True); segs.append("seg_end.mp4")
 open("list.txt", "w").write("".join(f"file '{s}'\n" for s in segs))
-run(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-i", "list.txt", "-vf", "eq=brightness=-0.12:contrast=1.06,fps=30,format=yuv420p",
+run(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-i", "list.txt", "-vf", "fps=30,format=yuv420p",
      "-c:v", "libx264", "-crf", "17", "-t", str(TOTAL), "cat.mp4"])
-ov = Image.new("RGBA", (1080, 1920), (0, 0, 0, 0)); px = ov.load()
-for y in range(1920):
-    a = 0
-    if y > 1000: a = min(150, int((y - 1000) / 600 * 150))
-    if y < 380: a = max(a, int((380 - y) / 380 * 130))
-    if 640 < y < 1300: a = max(a, int(110 * (1 - abs(y - 970) / 330)))
-    for x in range(1080): px[x, y] = (0, 0, 0, a)
-ov.save("grad.png")
-run(["ffmpeg", "-y", "-loglevel", "error", "-i", "cat.mp4", "-i", "grad.png", "-i", "logo-light.png", "-filter_complex",
-     f"[0:v][1:v]overlay=0:0:enable='lt(t,{ENDT})'[a];[2:v]scale=210:-1[l];[a][l]overlay=W-w-50:80:enable='lt(t,{ENDT})',format=yuv420p[v]",
+
+run(["ffmpeg", "-y", "-loglevel", "error", "-i", "cat.mp4", "-i", "logo-light.png", "-filter_complex",
+     f"[1:v]scale=260:-1[l];[0:v][l]overlay=(W-w)/2:120:enable='lt(t,{ENDT})',format=yuv420p[v]",
      "-map", "[v]", "-c:v", "libx264", "-crf", "17", "-pix_fmt", "yuv420p", "-r", "30", "-t", str(TOTAL), "base.mp4"])
 
 # ---------- captions ----------
@@ -133,7 +126,8 @@ a = ASS_HEAD.replace("70,70,", "80,80,")
 def ev(i, text):
     global a
     t0 = T[i] + 0.05; t1 = T[i + 1]
-    a += dlg(t0, t1 - 0.05, "Mid", text, extra=push(t1 - t0))
+    pos = house_pos(PB[i]) if i in PB else ""
+    a += dlg(t0, t1 - 0.05, "Mid", text, extra=pos + push(t1 - t0))
 def big(num, label, note=None, nsize=380, lsize=140):
     s = L(R, nsize, RLM + num) + NL + L(Wh, lsize, label)
     if note: s += NL + L(Wh, 90, note)

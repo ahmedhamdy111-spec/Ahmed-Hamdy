@@ -160,3 +160,28 @@ def finish(HERE, W, scenes, total, ass, logo_until, name, cover_t):
     shutil.move(sil, silp)
     run(["ffmpeg", "-y", "-loglevel", "error", "-i", silp, "-ss", str(cover_t), "-frames:v", "1", os.path.join(HERE, f"{name}_cover.png")])
     print("built", silp)
+
+# ---------- house style (Ahmed 2026-12-08): black background, photo in a band at the top, text on black under it ----------
+HOUSE_PHOTO_TOP, HOUSE_PHOTO_MAXH, HOUSE_TEXT_Y = 300, 780, 1150
+
+def house_frame(src_path, out):
+    """1080x1920 black frame; the photo fills the width in a band at the top (centre-cropped to at most
+    HOUSE_PHOTO_MAXH), with a thin red rule under it. Captions go on the black below (see house_pos)."""
+    im = Image.open(src_path).convert("RGB")
+    s = 1080 / im.width
+    fg = im.resize((1080, int(im.height * s)), Image.LANCZOS)
+    if fg.height > HOUSE_PHOTO_MAXH:
+        t = (fg.height - HOUSE_PHOTO_MAXH) // 2; fg = fg.crop((0, t, 1080, t + HOUSE_PHOTO_MAXH))
+    bg = Image.new("RGB", (1080, 1920), (0, 0, 0))
+    bg.paste(fg, (0, HOUSE_PHOTO_TOP))
+    bg.paste(Image.new("RGB", (1080, 8), (228, 1, 0)), (0, HOUSE_PHOTO_TOP + fg.height))
+    bg.save(out)
+    return HOUSE_PHOTO_TOP + fg.height + 8
+
+def house_pos(photo_bottom):
+    """ASS override placing a caption block top-centred on the black under the photo."""
+    return f"{{\\an8\\pos(540,{max(HOUSE_TEXT_Y, photo_bottom + 90)})}}"
+
+def house_black(out, dur):
+    run(["ffmpeg", "-y", "-loglevel", "error", "-f", "lavfi", "-i", f"color=c=black:s=1080x1920:r={FPS}:d={dur}",
+         "-c:v", "libx264", "-crf", "17", "-pix_fmt", "yuv420p", out])

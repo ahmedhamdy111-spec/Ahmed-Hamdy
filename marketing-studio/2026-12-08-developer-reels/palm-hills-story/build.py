@@ -2,7 +2,7 @@
 Image rule (Ahmed 2026-12-08): real photos of the project itself only; no renders, no people; else a black card.
 Needs work/ to hold: vo_raw.mp3 (Sattar, ElevenLabs), Cairo-*.ttf, logo-light.png, and src/ images
 (official palmhillsdevelopments.com images = o<N>.*, our web_public_listings photos = <project>_<n>.webp).
-Voice is sped up x1.1 (raw 94.9s -> 86.3s); the timeline below is in RAW voice seconds (ElevenLabs Scribe word times)."""
+Voice is sped up x1.1 (v2 voice raw 99.9s -> 90.8s); the timeline below is in RAW voice seconds (ElevenLabs Scribe word times)."""
 import os, sys, subprocess
 from PIL import Image, ImageFilter
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -60,45 +60,45 @@ def black(out, dur):
 
 # ---------- timeline: (raw end time, image or None for black) ----------
 TL = [
- (3.04, "o23.jpg"),      # 0 hook
- (5.10, "o103.jpg"),     # 1 20,000
+ (3.02, "o23.jpg"),      # 0 hook
+ (5.00, "o103.jpg"),     # 1 20,000
  (6.92, "o104.jpg"),     # 2 1997
- (8.52, "o119.jfif"),    # 3 50 projects
- (11.46, "o126.jpeg"),   # 4 34 delivered
- (14.44, "o23.jpg"),     # 5 40.5M sqm
- (16.42, None),          # 6 region by region
- (20.10, "o31.webp"),    # 7 West Cairo
- (22.36, "o101.jpg"),    # 8 PH October 2004
- (23.66, None),    # 9 Bamboo
- (24.56, "o79.webp"),    # 10 Golf Views
- (25.56, "parks_2.webp"),# 11 Palm Parks
- (28.42, "o54.png"),     # 12 Badya
- (30.76, None),# 13 3,000 feddan (Ahmed)
- (34.60, None),    # 14 2,700 units
- (38.36, None),# 15 Jirian
- (40.60, None),# 16 361 feddan
- (41.62, None),          # 17 PH One
- (42.88, None),     # 18 The Crown Extension
- (44.90, None),    # 19 Ritz-Carlton
- (47.14, None),          # 20 East Cairo
- (48.40, None),          # 21 PH Katameya 2006
- (49.88, None),     # 22 Village Gate
- (53.32, "o35.jpg"),     # 23 Village Gardens Katameya
- (56.36, "o88.jpg"),     # 24 PH New Cairo
- (59.96, "o124.jfif"),   # 25 8bn financing
- (63.40, None), # 26 Village de la Capitale
- (66.18, None),     # 27 North Coast / Hacienda Bay
- (67.56, None),     # 28 Hacienda White
- (69.40, None),   # 29 Hacienda West
- (71.48, None),# 30 Heneish
- (72.42, None), # 31 Blue
- (75.32, None),    # 32 Ras El Hekma
- (78.00, None),     # 33 5.65M
- (80.28, None),    # 34 4.8 km
- (82.84, None),    # 35 86%
- (85.20, None),     # 36 Alexandria
- (89.54, None),          # 37 Abu Dhabi
- (91.54, None),          # 38 Saadiyat
+ (8.60, "o119.jfif"),    # 3 50 projects
+ (11.72, "o126.jpeg"),   # 4 34 delivered
+ (14.76, "o23.jpg"),     # 5 40.5M sqm
+ (16.84, None),          # 6 region by region
+ (20.76, "o31.webp"),    # 7 West Cairo
+ (23.08, "o101.jpg"),    # 8 PH October 2004
+ (24.46, None),    # 9 Bamboo
+ (25.40, "o79.webp"),    # 10 Golf Views
+ (26.44, "parks_2.webp"),# 11 Palm Parks
+ (29.56, "o54.png"),     # 12 Badya
+ (32.20, None),# 13 3,000 feddan (Ahmed)
+ (36.12, None),    # 14 2,700 units
+ (40.20, None),# 15 Jirian
+ (42.54, None),# 16 361 feddan
+ (43.62, None),          # 17 PH One
+ (44.86, None),     # 18 The Crown Extension
+ (46.98, None),    # 19 Ritz-Carlton
+ (48.26, None),          # 20 East Cairo
+ (50.68, None),          # 21 PH Katameya 2006
+ (52.20, None),     # 22 Village Gate
+ (55.80, "o35.jpg"),     # 23 Village Gardens Katameya
+ (59.00, "o88.jpg"),     # 24 PH New Cairo
+ (62.52, "o124.jfif"),   # 25 8bn financing
+ (67.00, None), # 26 Village de la Capitale
+ (69.96, None),     # 27 North Coast / Hacienda Bay
+ (71.00, None),     # 28 Hacienda White
+ (73.40, None),   # 29 Hacienda West
+ (75.80, None),# 30 Heneish
+ (76.82, None), # 31 Blue
+ (79.80, None),    # 32 Ras El Hekma
+ (82.44, None),     # 33 5.65M
+ (84.76, None),    # 34 4.8 km
+ (87.40, None),    # 35 86%
+ (89.82, None),     # 36 Alexandria
+ (94.36, None),          # 37 Abu Dhabi
+ (96.44, None),          # 38 Saadiyat
 ]
 T = [0.0] + [round(e / SPEED, 3) for e, _ in TL]
 ENDT = T[-1]

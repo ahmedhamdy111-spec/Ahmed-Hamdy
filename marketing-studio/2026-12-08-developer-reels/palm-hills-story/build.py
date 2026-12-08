@@ -60,45 +60,45 @@ def black(out, dur):
 
 # ---------- timeline: (raw end time, image or None for black) ----------
 TL = [
- (3.16, "o23.jpg"),      # 0 hook
- (5.04, "o103.jpg"),     # 1 20,000
- (6.84, "o104.jpg"),     # 2 1997
- (8.60, "o119.jfif"),    # 3 50 projects
- (11.88, "o126.jpeg"),   # 4 34 delivered
+ (3.13, "o23.jpg"),      # 0 hook
+ (5.12, "o103.jpg"),     # 1 20,000
+ (7.00, "o104.jpg"),     # 2 1997
+ (8.76, "o119.jfif"),    # 3 50 projects
+ (11.96, "o126.jpeg"),   # 4 34 delivered
  (15.08, "o23.jpg"),     # 5 40.5M sqm
- (17.16, None),          # 6 region by region
- (21.04, "o31.webp"),    # 7 West Cairo
- (23.40, "o101.jpg"),    # 8 PH October 2004
- (24.84, None),    # 9 Bamboo
- (25.80, "o79.webp"),    # 10 Golf Views
- (26.84, "parks_2.webp"),# 11 Palm Parks
- (29.88, "o54.png"),     # 12 Badya
- (32.52, None),# 13 3,000 feddan (Ahmed)
- (36.60, None),    # 14 2,700 units
- (40.60, None),# 15 Jirian
- (43.04, None),# 16 361 feddan
- (44.10, None),          # 17 PH One
- (45.36, None),     # 18 The Crown Extension
- (47.38, None),    # 19 Ritz-Carlton
- (49.78, None),          # 20 East Cairo
- (51.12, None),          # 21 PH Katameya 2006
- (52.68, None),     # 22 Village Gate
- (56.28, "o35.jpg"),     # 23 Village Gardens Katameya
- (59.56, "o88.jpg"),     # 24 PH New Cairo
- (63.24, "o124.jfif"),   # 25 8bn financing
- (67.88, None), # 26 Village de la Capitale
- (70.84, None),     # 27 North Coast / Hacienda Bay
- (71.88, None),     # 28 Hacienda White
- (74.36, None),   # 29 Hacienda West
- (76.76, None),# 30 Heneish
- (77.76, None), # 31 Blue
- (80.84, None),    # 32 Ras El Hekma
- (83.80, None),     # 33 5.65M
- (86.04, None),    # 34 4.8 km
- (88.76, None),    # 35 86%
- (91.20, None),     # 36 Alexandria
- (95.84, None),          # 37 Abu Dhabi
- (97.84, None),          # 38 Saadiyat
+ (17.24, None),          # 6 region by region
+ (21.36, "o31.webp"),    # 7 West Cairo
+ (23.84, "o101.jpg"),    # 8 PH October 2004
+ (25.24, None),    # 9 Bamboo
+ (26.24, "o79.webp"),    # 10 Golf Views
+ (27.32, "parks_2.webp"),# 11 Palm Parks
+ (30.44, "o54.png"),     # 12 Badya
+ (33.08, None),# 13 3,000 feddan (Ahmed)
+ (37.08, None),    # 14 2,700 units
+ (41.08, None),# 15 Jirian
+ (43.52, None),# 16 361 feddan
+ (44.68, None),          # 17 PH One
+ (46.00, None),     # 18 The Crown Extension
+ (48.08, None),    # 19 Ritz-Carlton
+ (49.36, None),          # 20 East Cairo
+ (51.92, None),          # 21 PH Katameya 2006
+ (53.48, None),     # 22 Village Gate
+ (57.16, "o35.jpg"),     # 23 Village Gardens Katameya
+ (59.08, "o88.jpg"),     # 24 PH New Cairo
+ (64.12, "o124.jfif"),   # 25 8bn financing
+ (68.84, None), # 26 Village de la Capitale
+ (71.88, None),     # 27 North Coast / Hacienda Bay
+ (72.92, None),     # 28 Hacienda White
+ (75.40, None),   # 29 Hacienda West
+ (77.80, None),# 30 Heneish
+ (78.84, None), # 31 Blue
+ (81.88, None),    # 32 Ras El Hekma
+ (84.96, None),     # 33 5.65M
+ (87.32, None),    # 34 4.8 km
+ (90.04, None),    # 35 86%
+ (92.68, None),     # 36 Alexandria
+ (97.44, None),          # 37 Abu Dhabi
+ (99.52, None),          # 38 Saadiyat
 ]
 T = [0.0] + [round(e / SPEED, 3) for e, _ in TL]
 ENDT = T[-1]

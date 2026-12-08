@@ -69,40 +69,40 @@ TL = [
  (8.60, ['o119.jfif', 'w043.jpg']),  # 3 50 projects
  (12.48, ['o126.jpeg', 'n_palm-hills-kat_337.webp+n_the-village-ga_352.webp', 'w084.jpg']),  # 4 34 delivered
  (15.48, ['w058.jpg+n_palm-parks_11623.webp', 'w102.jpg']),  # 5 40.5M sqm
- (21.17, ['w064.jpg', 'o49.jpg']),  # 6 Yasseen Mansour (Chairman & Group CEO)
- (23.25, ['w105.jpg', 'n_palm-hills-oct_368.webp']),  # 7 region by region
- (27.53, ['o31.webp', 'n_palm-hills-oct_365.webp+n_palm-hills-oct_367.webp']),  # 8 West Cairo
- (29.89, ['o101.jpg', 'w099.jpg', 'n_palm-hills-oct_370.webp']),  # 9 PH October 2004
- (31.21, None),  # 10 Bamboo
- (32.09, ['n_palm-hills-gol_377.webp']),  # 11 Golf Views
- (33.17, ['n_palm-parks_11622.webp']),  # 12 Palm Parks
- (36.13, ['o54.png', 'n_badya_13630.webp']),  # 13 Badya
- (38.69, ['n_badya_13629.webp']),  # 14 3,000 feddan (Ahmed)
- (42.61, ['n_badya_13631.webp', 'n_badya_13636.webp']),  # 15 2,700 units
- (46.61, ['jirian_1.webp', 'jirian_2.webp']),  # 16 Jirian
- (48.89, ['jirian_3.webp']),  # 17 361 feddan
- (49.97, None),  # 18 PH One
- (51.29, ['w049.jpg']),  # 19 The Crown Extension
- (53.37, None),  # 20 Ritz-Carlton
- (54.65, ['n_palm-hills-kat_336.webp']),  # 21 East Cairo
- (57.13, ['n_palm-hills-kat_339.webp', 'n_palm-hills-kat_341.webp+n_palm-hills-kat_344.webp']),  # 22 PH Katameya 2006
- (58.69, ['n_the-village-ga_350.webp', 'n_the-village-ga_353.webp']),  # 23 Village Gate
- (62.13, ['o35.jpg', 'n_palm-hills-kat_343.webp+n_palm-hills-kat_348.webp']),  # 24 Village Gardens Katameya
- (64.05, ['o88.jpg', 'n_palm-hills-new_9867.webp']),  # 25 PH New Cairo
- (69.01, ['o124.jfif', 'w086.jpg', 'n_palm-hills-new_9868.webp', 'n_palm-hills-new_9866.webp']),  # 26 8bn financing
- (73.73, ['vdlc_1.webp', 'vdlc_3.webp']),  # 27 Village de la Capitale
- (76.69, None),  # 28 North Coast / Hacienda Bay
- (77.77, ['n_hacienda-white_421.webp']),  # 29 Hacienda White
- (80.77, None),  # 30 Hacienda West
- (83.21, ['n_hacienda-henei_8964.webp']),  # 31 Heneish
- (84.21, ['n_hacienda-blue_10568.webp']),  # 32 Blue
- (87.33, ['rh_1.webp', 'rh_3.webp']),  # 33 Ras El Hekma
- (90.09, ['rh_2.webp']),  # 34 5.65M
- (92.37, None),  # 35 4.8 km
- (95.01, None),  # 36 86%
- (97.49, ['n_palm-hills-ale_4284.webp']),  # 37 Alexandria
- (102.01, None),  # 38 Abu Dhabi
- (104.05, None),  # 39 Saadiyat
+ (20.51, ['w064.jpg', 'o49.jpg']),  # 6 Yasseen Mansour (Chairman & Group CEO)
+ (22.59, ['w105.jpg', 'n_palm-hills-oct_368.webp']),  # 7 region by region
+ (26.87, ['o31.webp', 'n_palm-hills-oct_365.webp+n_palm-hills-oct_367.webp']),  # 8 West Cairo
+ (29.23, ['o101.jpg', 'w099.jpg', 'n_palm-hills-oct_370.webp']),  # 9 PH October 2004
+ (30.55, None),  # 10 Bamboo
+ (31.43, ['n_palm-hills-gol_377.webp']),  # 11 Golf Views
+ (32.51, ['n_palm-parks_11622.webp']),  # 12 Palm Parks
+ (35.47, ['o54.png', 'n_badya_13630.webp']),  # 13 Badya
+ (38.03, ['n_badya_13629.webp']),  # 14 3,000 feddan (Ahmed)
+ (41.95, ['n_badya_13631.webp', 'n_badya_13636.webp']),  # 15 2,700 units
+ (45.95, ['jirian_1.webp', 'jirian_2.webp']),  # 16 Jirian
+ (48.23, ['jirian_3.webp']),  # 17 361 feddan
+ (49.31, None),  # 18 PH One
+ (50.63, ['w049.jpg']),  # 19 The Crown Extension
+ (52.71, None),  # 20 Ritz-Carlton
+ (53.99, ['n_palm-hills-kat_336.webp']),  # 21 East Cairo
+ (56.47, ['n_palm-hills-kat_339.webp', 'n_palm-hills-kat_341.webp+n_palm-hills-kat_344.webp']),  # 22 PH Katameya 2006
+ (58.03, ['n_the-village-ga_350.webp', 'n_the-village-ga_353.webp']),  # 23 Village Gate
+ (61.47, ['o35.jpg', 'n_palm-hills-kat_343.webp+n_palm-hills-kat_348.webp']),  # 24 Village Gardens Katameya
+ (63.39, ['o88.jpg', 'n_palm-hills-new_9867.webp']),  # 25 PH New Cairo
+ (68.35, ['o124.jfif', 'w086.jpg', 'n_palm-hills-new_9868.webp', 'n_palm-hills-new_9866.webp']),  # 26 8bn financing
+ (73.07, ['vdlc_1.webp', 'vdlc_3.webp']),  # 27 Village de la Capitale
+ (76.03, None),  # 28 North Coast / Hacienda Bay
+ (77.11, ['n_hacienda-white_421.webp']),  # 29 Hacienda White
+ (80.11, None),  # 30 Hacienda West
+ (82.55, ['n_hacienda-henei_8964.webp']),  # 31 Heneish
+ (83.55, ['n_hacienda-blue_10568.webp']),  # 32 Blue
+ (86.67, ['rh_1.webp', 'rh_3.webp']),  # 33 Ras El Hekma
+ (89.43, ['rh_2.webp']),  # 34 5.65M
+ (91.71, None),  # 35 4.8 km
+ (94.35, None),  # 36 86%
+ (96.83, ['n_palm-hills-ale_4284.webp']),  # 37 Alexandria
+ (101.35, None),  # 38 Abu Dhabi
+ (103.39, None),  # 39 Saadiyat
 ]
 T = [0.0] + [round(e / SPEED, 3) for e, _ in TL]
 ENDT = T[-1]
@@ -165,7 +165,7 @@ ev(2, big("1997", "بدأت الشركة", None, 400, 150))
 ev(3, big("50", "مشروع", None, 440, 170))
 ev(4, big("34", "مشروع اتسلّم", "وكلهم ساكنين وعايشين", 440, 150))
 ev(5, big("40.5", "مليون متر أرض", None, 400, 140))
-ev(6, L(Wh, 110, "والنهارده بيقودها") + NL + L(R, 190, "ياسين منصور") + NL + L(Wh, 84, "رئيس مجلس الادارة") + NL + L(Wh, 84, "والرئيس التنفيذي للمجموعة"))
+ev(6, L(Wh, 120, "بيقودها") + NL + L(R, 190, "ياسين منصور") + NL + L(Wh, 84, "رئيس مجلس الادارة") + NL + L(Wh, 84, "والرئيس التنفيذي للمجموعة"))
 ev(7, L(Wh, 140, "تعالى نلف") + NL + L(R, 190, "منطقة منطقة"))
 ev(8, region("غرب القاهرة", "كلهم ساكنين وعايشين"))
 ev(9, proj("بالم هيلز أكتوبر") + NL + L(Wh, 200, RLM + "2004"))

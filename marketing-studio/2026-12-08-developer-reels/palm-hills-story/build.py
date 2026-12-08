@@ -1,7 +1,8 @@
 """Palm Hills company-story reel, built on the server. Run: python3 build.py
 Image rule (Ahmed 2026-12-08): real photos of the project itself only; no renders, no people; else a black card.
 Needs work/ to hold: vo_raw.mp3 (Sattar, ElevenLabs), Cairo-*.ttf, logo-light.png, and src/ images
-(official palmhillsdevelopments.com images = o<N>.*, our web_public_listings photos = <project>_<n>.webp).
+(official palmhillsdevelopments.com images = o<N>.* and w<N>.* (2nd pull, Dec 8), our web_public_listings photos = <project>_<n>.webp).
+A TL entry holds a list of photos; the line's time is split evenly between them.
 Voice is sped up x1.1 (v3 voice raw 101.3s -> 92.1s); the timeline below is in RAW voice seconds (ElevenLabs Scribe word times)."""
 import os, re, sys, subprocess
 from PIL import Image, ImageFilter
@@ -27,10 +28,10 @@ html = """<!doctype html><html lang=ar dir=rtl><head><meta charset=utf-8><style>
 .n{direction:ltr;unicode-bidi:isolate;display:inline-block}</style></head><body>
 <div style="position:absolute;top:300px;left:0;right:0;text-align:center">
 <img src=logo-light.png style="width:560px">
-<div style="font-size:80px;font-weight:900;margin:80px 80px 0;line-height:1.35">عايز تعرف المتاح<br>في مشاريع بالم هيلز؟</div>
-<div style="font-size:80px;font-weight:900;margin-top:70px"><span class=n>arabianestate.com</span></div>
-<div style="font-size:70px;font-weight:700;margin-top:70px">أو ابعتلنا</div><div style="font-size:115px;font-weight:900">واتساب</div>
-<div style="font-size:130px;font-weight:900;color:#e40001"><span class=n>01000261129</span></div>
+<div style="font-size:76px;font-weight:900;margin:80px 70px 0;line-height:1.35">تفاصيل مشاريع بالم هيلز<br>والوحدات المتاحة</div>
+<div style="font-size:70px;font-weight:700;margin-top:60px">ادخل على</div>
+<div style="font-size:96px;font-weight:900;color:#e40001"><span class=n>arabianestate.com</span></div>
+<div style="font-size:56px;font-weight:700;margin-top:110px;color:#bbb">أو واتساب <span class=n>01000261129</span></div>
 </div></body></html>"""
 open("endcard.html", "w", encoding="utf-8").write(html)
 run([CHROME, "--headless=new", "--no-sandbox", "--disable-gpu", "--hide-scrollbars", "--force-device-scale-factor=1",
@@ -60,55 +61,58 @@ def black(out, dur):
 
 # ---------- timeline: (raw end time, image or None for black) ----------
 TL = [
- (3.13, "o23.jpg"),      # 0 hook
- (5.12, "o103.jpg"),     # 1 20,000
- (7.00, "o104.jpg"),     # 2 1997
- (8.76, "o119.jfif"),    # 3 50 projects
- (11.96, "o126.jpeg"),   # 4 34 delivered
- (15.08, "o23.jpg"),     # 5 40.5M sqm
- (17.24, None),          # 6 region by region
- (21.36, "o31.webp"),    # 7 West Cairo
- (23.84, "o101.jpg"),    # 8 PH October 2004
- (25.24, None),    # 9 Bamboo
- (26.24, "o79.webp"),    # 10 Golf Views
- (27.32, "parks_2.webp"),# 11 Palm Parks
- (30.44, "o54.png"),     # 12 Badya
- (33.08, None),# 13 3,000 feddan (Ahmed)
- (37.08, None),    # 14 2,700 units
- (41.08, None),# 15 Jirian
- (43.52, None),# 16 361 feddan
- (44.68, None),          # 17 PH One
- (46.00, None),     # 18 The Crown Extension
- (48.08, None),    # 19 Ritz-Carlton
- (49.36, None),          # 20 East Cairo
- (51.92, None),          # 21 PH Katameya 2006
- (53.48, None),     # 22 Village Gate
- (57.16, "o35.jpg"),     # 23 Village Gardens Katameya
- (59.08, "o88.jpg"),     # 24 PH New Cairo
- (64.12, "o124.jfif"),   # 25 8bn financing
- (68.84, None), # 26 Village de la Capitale
- (71.88, None),     # 27 North Coast / Hacienda Bay
- (72.92, None),     # 28 Hacienda White
- (75.40, None),   # 29 Hacienda West
- (77.80, None),# 30 Heneish
- (78.84, None), # 31 Blue
- (81.88, None),    # 32 Ras El Hekma
- (84.96, None),     # 33 5.65M
- (87.32, None),    # 34 4.8 km
- (90.04, None),    # 35 86%
- (92.68, None),     # 36 Alexandria
- (97.44, None),          # 37 Abu Dhabi
- (99.52, None),          # 38 Saadiyat
+ (3.05, ['o23.jpg', 'w026.jpg']),  # 0 hook
+ (5.04, ['o103.jpg', 'w037.jpg']),  # 1 20,000
+ (6.92, ['o104.jpg']),  # 2 1997
+ (8.68, ['o119.jfif', 'w043.jpg']),  # 3 50 projects
+ (11.80, ['o126.jpeg', 'w064.jpg', 'w084.jpg']),  # 4 34 delivered
+ (14.84, ['w058.jpg', 'w102.jpg']),  # 5 40.5M sqm
+ (17.00, ['w105.jpg']),  # 6 region by region
+ (20.96, ['o31.webp']),  # 7 West Cairo
+ (23.40, ['o101.jpg', 'w099.jpg']),  # 8 PH October 2004
+ (24.80, None),  # 9 Bamboo
+ (25.68, ['o79.webp', 'w094.jpg']),  # 10 Golf Views
+ (26.76, ['parks_2.webp', 'parks_1.webp']),  # 11 Palm Parks
+ (29.80, ['o54.png']),  # 12 Badya
+ (32.44, None),  # 13 3,000 feddan (Ahmed)
+ (36.44, None),  # 14 2,700 units
+ (40.52, None),  # 15 Jirian
+ (42.84, None),  # 16 361 feddan
+ (44.00, None),  # 17 PH One
+ (45.36, None),  # 18 The Crown Extension
+ (47.36, None),  # 19 Ritz-Carlton
+ (48.68, None),  # 20 East Cairo
+ (51.08, None),  # 21 PH Katameya 2006
+ (52.68, None),  # 22 Village Gate
+ (56.28, ['o35.jpg']),  # 23 Village Gardens Katameya
+ (58.12, ['o88.jpg', 'w086.jpg']),  # 24 PH New Cairo
+ (63.32, ['o124.jfif']),  # 25 8bn financing
+ (67.88, None),  # 26 Village de la Capitale
+ (70.92, None),  # 27 North Coast / Hacienda Bay
+ (71.96, None),  # 28 Hacienda White
+ (74.44, None),  # 29 Hacienda West
+ (76.92, None),  # 30 Heneish
+ (77.96, None),  # 31 Blue
+ (81.00, None),  # 32 Ras El Hekma
+ (83.96, None),  # 33 5.65M
+ (86.28, None),  # 34 4.8 km
+ (88.92, None),  # 35 86%
+ (91.36, None),  # 36 Alexandria
+ (96.08, None),  # 37 Abu Dhabi
+ (98.30, None),  # 38 Saadiyat
 ]
 T = [0.0] + [round(e / SPEED, 3) for e, _ in TL]
 ENDT = T[-1]
 segs = []; PB = {}   # house style: black background, photo band on top, text under it
 for i, (_, img) in enumerate(TL):
     d = round(T[i + 1] - T[i], 3); out = f"seg_{i}.mp4"
-    if img is None: house_black(out, d)
-    else:
-        png = f"f_{i}.png"; PB[i] = house_frame(os.path.join(SRC, img), png); kb(png, out, d, zin=(i % 2 == 0))
-    segs.append(out)
+    if img is None: house_black(out, d); segs.append(out); continue
+    n = len(img); sub = round(d / n, 3); bots = []
+    for j, name in enumerate(img):
+        png = f"f_{i}_{j}.png"; o = f"seg_{i}_{j}.mp4"
+        bots.append(house_frame(os.path.join(SRC, name), png))
+        kb(png, o, round(d - sub * (n - 1), 3) if j == n - 1 else sub, zin=((i + j) % 2 == 0)); segs.append(o)
+    PB[i] = max(bots)
 kb(os.path.join(W, "endcard.png"), "seg_end.mp4", round(TOTAL - ENDT, 3), zin=True); segs.append("seg_end.mp4")
 open("list.txt", "w").write("".join(f"file '{s}'\n" for s in segs))
 run(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-i", "list.txt", "-vf", "fps=30,format=yuv420p",

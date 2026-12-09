@@ -35,7 +35,8 @@
 - Callouts: «أسعار وخطط سداد محدّثة»، «من السبت للخميس 10–10».
 
 ## قبل التشغيل (لازم)
-1. ربط GA4 بجوجل أدز، واستيراد `generate_lead` و`whatsapp_click` و`call_click` كتحويلات.
+1. ✅ (اتأكدنا يوم 2026-12-09 من Supermetrics) GA4 مربوط بجوجل أدز، و`generate_lead` و`whatsapp_click` متسجلين تحويلات Primary (ONE_PER_CLICK). الناقص اختياري: `call_click` لسه مش متضاف كتحويل.
+   - الرفع من هنا: Supermetrics write access مقفول، فالرفع هيطلع لينك موافقة لأحمد. أو أحمد يرفع الـCSV بنفسه من Ads Editor.
 2. «نزّل» صريحة من أحمد.
 
 ## ملاحظات على البيانات

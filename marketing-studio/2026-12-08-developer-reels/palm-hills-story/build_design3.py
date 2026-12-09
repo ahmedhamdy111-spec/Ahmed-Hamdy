@@ -87,7 +87,8 @@ TASHKEEL = re.compile("[ً-ْ]")
 imgs = {"__logo": "file://" + os.path.join(WORK, "logo-light.png"), "__end": "file://" + os.path.join(WORK, "endcard.png")}
 # Real video clips (Ahmed 2026-12-09): official Palm Hills Badya drone film from the developer's sales group,
 # kept in work/src/vid/badya_official_progress.mov; clean shots (no logos/text) cut to 30fps JPG frames in work/src/vid/<clip>/.
-VIDEO = {13: "vid:badya_a", 14: "vid:badya_b", 15: "vid:badya_c"}
+VIDEO = {13: "vid:badya_a", 14: "vid:badya_b", 15: "vid:badya_c",   # Badya official drone film
+         25: "vid:phnc_a", 26: "vid:phnc_b"}                            # PH New Cairo official film (top strip cropped: corner logos)
 vids = {}
 for clip in set(VIDEO.values()):
     d = os.path.join(SRC, "vid", clip[4:]); fr = sorted(os.listdir(d))

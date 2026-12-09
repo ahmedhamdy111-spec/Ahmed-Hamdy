@@ -90,19 +90,21 @@ TL = [
  (61.47, ['o35.jpg', 'n_palm-hills-kat_343.webp+n_palm-hills-kat_348.webp']),  # 24 Village Gardens Katameya
  (63.39, ['o88.jpg', 'n_palm-hills-new_9867.webp']),  # 25 PH New Cairo
  (68.35, ['o124.jfif', 'w086.jpg', 'n_palm-hills-new_9868.webp', 'n_palm-hills-new_9866.webp']),  # 26 8bn financing
- (73.07, ['vdlc_1c.jpg', 'vdlc_2c.jpg']),  # 27 Village de la Capitale
- (76.03, None),  # 28 North Coast / Hacienda Bay
- (77.11, ['n_hacienda-white_421.webp']),  # 29 Hacienda White
- (80.11, ['off_hwest_2c.jpg']),  # 30 Hacienda West
- (82.55, ['n_hacienda-henei_8964.webp']),  # 31 Heneish
- (83.55, ['off_blue_4.jpg', 'off_blue_6.jpg']),  # 32 Blue
- (86.67, ['off_rh_2.png', 'off_rh_8.png']),  # 33 Ras El Hekma
- (89.43, ['off_rh_4.png']),  # 34 5.65M
- (91.71, ['off_rh_6.png']),  # 35 4.8 km
- (94.35, ['off_rh_3.jpg']),  # 36 86%
- (96.83, ['off_alex_4.jpg']),  # 37 Alexandria
- (101.35, None),  # 38 Abu Dhabi
- (103.39, None),  # 39 Saadiyat
+ (70.97, ['off_h97_4.jpeg', 'off_h97_2.png']),  # 27a 97 Hills
+ (72.87, ['off_h97_6.png']),  # 27b 97 feddan
+ (79.98, ['vdlc_1c.jpg', 'vdlc_2c.jpg']),  # 27c Village de la Capitale
+ (83.1, None),  # 28 North Coast / Hacienda Bay
+ (84.18, ['n_hacienda-white_421.webp']),  # 29 Hacienda White
+ (87.18, ['off_hwest_2c.jpg']),  # 30 Hacienda West
+ (89.62, ['n_hacienda-henei_8964.webp']),  # 31 Heneish
+ (90.62, ['off_blue_4.jpg', 'off_blue_6.jpg']),  # 32 Blue
+ (93.74, ['off_rh_2.png', 'off_rh_8.png']),  # 33 Ras El Hekma
+ (96.5, ['off_rh_4.png']),  # 34 5.65M
+ (98.78, ['off_rh_6.png']),  # 35 4.8 km
+ (101.42, ['off_rh_3.jpg']),  # 36 86%
+ (103.9, ['off_alex_4.jpg']),  # 37 Alexandria
+ (108.42, None),  # 38 Abu Dhabi
+ (110.46, None),  # 39 Saadiyat
 ]
 T = [0.0] + [round(e / SPEED, 3) for e, _ in TL]
 ENDT = T[-1]

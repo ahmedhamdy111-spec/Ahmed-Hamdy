@@ -73,7 +73,7 @@ TL = [
  (22.59, ['w105.jpg', 'n_palm-hills-oct_368.webp']),  # 7 region by region
  (26.87, ['o31.webp', 'n_palm-hills-oct_365.webp+n_palm-hills-oct_367.webp']),  # 8 West Cairo
  (29.23, ['o101.jpg', 'w099.jpg', 'n_palm-hills-oct_370.webp']),  # 9 PH October 2004
- (30.55, None),  # 10 Bamboo
+ (30.55, ['n_bamboo_400.webp', 'n_bamboo_403.webp']),  # 10 Bamboo
  (31.43, ['n_palm-hills-gol_377.webp']),  # 11 Golf Views
  (32.51, ['n_palm-parks_11622.webp']),  # 12 Palm Parks
  (35.47, ['o54.png', 'n_badya_13630.webp']),  # 13 Badya
@@ -81,9 +81,9 @@ TL = [
  (41.95, ['n_badya_13631.webp', 'n_badya_13636.webp']),  # 15 2,700 units
  (45.95, ['jirian_1.webp', 'jirian_2.webp']),  # 16 Jirian
  (48.23, ['jirian_3.webp']),  # 17 361 feddan
- (49.31, None),  # 18 PH One
- (50.63, None),  # 19 The Crown Extension
- (52.71, None),  # 20 Ritz-Carlton
+ (49.31, ['off_pho_2.jpg', 'off_pho_6.jpg']),  # 18 PH One
+ (50.63, ['off_ce_2.jpg', 'off_ce_4.jpg']),  # 19 The Crown Extension
+ (52.71, ['off_ritz_1.jpg', 'off_ritzpg_3.jpg']),  # 20 Ritz-Carlton
  (53.99, ['n_palm-hills-kat_336.webp']),  # 21 East Cairo
  (56.47, ['n_palm-hills-kat_339.webp', 'n_palm-hills-kat_341.webp+n_palm-hills-kat_344.webp']),  # 22 PH Katameya 2006
  (58.03, ['n_the-village-ga_350.webp', 'n_the-village-ga_353.webp']),  # 23 Village Gate
@@ -93,14 +93,14 @@ TL = [
  (73.07, ['vdlc_1c.jpg', 'vdlc_2c.jpg']),  # 27 Village de la Capitale
  (76.03, None),  # 28 North Coast / Hacienda Bay
  (77.11, ['n_hacienda-white_421.webp']),  # 29 Hacienda White
- (80.11, None),  # 30 Hacienda West
+ (80.11, ['off_hwest_2c.jpg']),  # 30 Hacienda West
  (82.55, ['n_hacienda-henei_8964.webp']),  # 31 Heneish
- (83.55, ['blue_5c.jpg']),  # 32 Blue
- (86.67, None),  # 33 Ras El Hekma
- (89.43, None),  # 34 5.65M
- (91.71, None),  # 35 4.8 km
- (94.35, None),  # 36 86%
- (96.83, ['n_palm-hills-ale_4284.webp']),  # 37 Alexandria
+ (83.55, ['off_blue_4.jpg', 'off_blue_6.jpg']),  # 32 Blue
+ (86.67, ['off_rh_2.png', 'off_rh_8.png']),  # 33 Ras El Hekma
+ (89.43, ['off_rh_4.png']),  # 34 5.65M
+ (91.71, ['off_rh_6.png']),  # 35 4.8 km
+ (94.35, ['off_rh_3.jpg']),  # 36 86%
+ (96.83, ['off_alex_4.jpg']),  # 37 Alexandria
  (101.35, None),  # 38 Abu Dhabi
  (103.39, None),  # 39 Saadiyat
 ]

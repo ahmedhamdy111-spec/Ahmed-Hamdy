@@ -54,3 +54,8 @@
 - بيان 9 شهور 2025 (5-10-2025): https://ir.palmhillsdevelopments.com/en-us/newsevents/newsarticle/palm-hills-developments-announces-egp182-billion-in-sales-in-9m2025-and-the-acquisition-of-two-strategic-land-plots-in-new-administrative-capital-and-new-cairo — اسمها وقتها «Palm Hills New Cairo Extension»، 97 فدان جنب PHNC، والإطلاق المتوقع قبل آخر السنة.
 - بيان الربع الأول 2026: مبيعات الشرق 29.5 مليار من فيليج دي لا كابيتال وPHNC و97 هيلز مع بعض (مش رقم لوحده لـ97 هيلز).
 - مواقع البروكرز (ذا بوينت، دي بروبرتي) فيها كلام مختلف (2024، نوفمبر)، ومش بنعتمد عليها.
+
+## صور الكروت (2026-12-09، بعد طلب أحمد إن مفيش كارت من غير صورة)
+- `off_*`: صور رسمية من موقع بالم هيلز (palmhillsdevelopments.com، صفحات المشاريع اللي بتيجي من `phd-appsrv-prod-01.azurewebsites.net/api/en-us/Residential/GetResidentialProjects`، والصور نفسها على assets-us-01.kc-usercontent.com). كلها 3D للمشاريع اللي بتتبني: بالم هيلز وان، ذا كراون إكستنشن، ريتز كارلتون، هاسيندا بلو، هاسيندا راس الحكمة، 97 هيلز، هاسيندا ويست (مقصوصة عشان واحدة واقفة على اليمين). أما بالم هيلز اسكندرية `off_alex_4` فهي لايف.
+- `n_bamboo_400/403`: صور لايف لبامبو إكستنشن من صفحة Nawy (prod-images.nawy.com/processed/compound_image/image/400 و403).
+- اتشالت أي صورة فيها ناس: blue_2، وhwest_4، وvdlc_4، وبامبو thumbnail، وهاسيندا باي thumbnail.

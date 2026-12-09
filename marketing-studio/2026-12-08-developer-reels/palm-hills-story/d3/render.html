@@ -88,7 +88,7 @@ function S_search(seg,lt){
   let h="";
   seg.photos.slice(0,2).forEach((p,i)=>{const st=0.9+i*0.35, a=E.out((lt-st)/0.35); if(a<=0)return;
     h+=`<div class=pol style="width:520px;top:${1060+40*(1-a)}px;left:${i?60:500}px;padding:16px 16px 0;opacity:${a};transform:rotate(${i?4:-5}deg)"><div class=ph style="width:488px;height:360px">${photoHTML(p,1+0.05*lt,488,360)}</div><div class=cap style="height:40px"></div></div>`});
-  h+=`<div class=ab style="left:50px;right:50px;top:700px;height:160px;background:#fff;border-radius:80px;display:flex;align-items:center;padding:0 50px;color:#111;font-size:66px;font-weight:900;box-shadow:0 0 80px rgba(228,1,0,.35)">
+  h+=`<div class=ab style="left:50px;right:50px;top:700px;height:160px;background:#fff;border-radius:80px;display:flex;align-items:center;padding:0 44px;color:#111;font-size:60px;font-weight:900;white-space:nowrap;box-shadow:0 0 80px rgba(228,1,0,.35)">
   <svg width=70 height=70 viewBox="0 0 24 24" style="margin-left:26px;flex:none"><circle cx=10 cy=10 r=7 fill=none stroke="#e40001" stroke-width=3 /><line x1=15 y1=15 x2=22 y2=22 stroke="#e40001" stroke-width=3.4 stroke-linecap=round /></svg>
   <span>${esc(q.slice(0,nch))}</span>${cur}</div>`;
   h+=`<div class=txt style="top:560px;font-size:52px;font-weight:700;color:#999">السؤال اللي الكل بيسأله</div>`;

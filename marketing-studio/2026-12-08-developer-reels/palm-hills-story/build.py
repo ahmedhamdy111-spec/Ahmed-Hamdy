@@ -82,7 +82,7 @@ TL = [
  (45.95, ['jirian_1.webp', 'jirian_2.webp']),  # 16 Jirian
  (48.23, ['jirian_3.webp']),  # 17 361 feddan
  (49.31, None),  # 18 PH One
- (50.63, ['w049.jpg']),  # 19 The Crown Extension
+ (50.63, None),  # 19 The Crown Extension
  (52.71, None),  # 20 Ritz-Carlton
  (53.99, ['n_palm-hills-kat_336.webp']),  # 21 East Cairo
  (56.47, ['n_palm-hills-kat_339.webp', 'n_palm-hills-kat_341.webp+n_palm-hills-kat_344.webp']),  # 22 PH Katameya 2006
@@ -90,14 +90,14 @@ TL = [
  (61.47, ['o35.jpg', 'n_palm-hills-kat_343.webp+n_palm-hills-kat_348.webp']),  # 24 Village Gardens Katameya
  (63.39, ['o88.jpg', 'n_palm-hills-new_9867.webp']),  # 25 PH New Cairo
  (68.35, ['o124.jfif', 'w086.jpg', 'n_palm-hills-new_9868.webp', 'n_palm-hills-new_9866.webp']),  # 26 8bn financing
- (73.07, ['vdlc_1.webp', 'vdlc_3.webp']),  # 27 Village de la Capitale
+ (73.07, ['vdlc_1c.jpg', 'vdlc_2c.jpg']),  # 27 Village de la Capitale
  (76.03, None),  # 28 North Coast / Hacienda Bay
  (77.11, ['n_hacienda-white_421.webp']),  # 29 Hacienda White
  (80.11, None),  # 30 Hacienda West
  (82.55, ['n_hacienda-henei_8964.webp']),  # 31 Heneish
- (83.55, ['n_hacienda-blue_10568.webp']),  # 32 Blue
- (86.67, ['rh_1.webp', 'rh_3.webp']),  # 33 Ras El Hekma
- (89.43, ['rh_2.webp']),  # 34 5.65M
+ (83.55, ['blue_5c.jpg']),  # 32 Blue
+ (86.67, None),  # 33 Ras El Hekma
+ (89.43, None),  # 34 5.65M
  (91.71, None),  # 35 4.8 km
  (94.35, None),  # 36 86%
  (96.83, ['n_palm-hills-ale_4284.webp']),  # 37 Alexandria

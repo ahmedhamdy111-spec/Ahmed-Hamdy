@@ -126,7 +126,7 @@ function S_dossier(seg,lt){
     h+=`<div class=ab style="left:130px;top:${360}px;width:820px;height:620px;opacity:${a};transform:translateX(${sx}px) rotate(-2deg) scale(${sc})">
       <div class=ab style="right:0;top:0;width:300px;height:70px;background:#1c1c1c;border:3px solid #3a3a3a;border-bottom:none;border-radius:18px 18px 0 0"></div>
       <div class=ab style="left:0;right:0;top:66px;bottom:0;background:linear-gradient(160deg,#1f1f1f,#121212);border:3px solid #3a3a3a;border-radius:0 0 22px 22px;display:flex;flex-direction:column;align-items:center;justify-content:center">
-      <div style="font-size:50px;color:#777;font-weight:700">ملف</div><div class=fit style="font-size:110px;font-weight:900;color:#fff;white-space:nowrap">${esc(seg.title)}</div></div></div>`;
+      <div class=fit style="font-size:110px;font-weight:900;color:#fff;white-space:nowrap">${esc(seg.title)}</div></div></div>`;
   }
   ps.forEach((p,k)=>{
     const st=k*sub; if(lt<st) return; const q=(lt-st)/0.35, a=E.cl(q*1.6);
@@ -156,8 +156,7 @@ async function render(t){
   if(seg.type!=="end"){
     const pr=Math.min(1,t/SPEC.endt);
     h=`<div class=ab style="left:40px;top:64px;width:1000px;height:10px;background:#2c2c2c;border-radius:5px;direction:ltr"><div style="width:${pr*100}%;height:100%;background:#e40001;border-radius:5px"></div></div>
-    <img src="${IMGS.__logo}" class=ab style="left:420px;top:112px;width:240px">
-    <div class=txt style="top:196px;font-size:38px;font-weight:700;color:#8a8a8a">${esc(SPEC.series)}</div>`+h;
+    <img src="${IMGS.__logo}" class=ab style="left:420px;top:112px;width:240px">`+h;
     const io=E.cl(lt/0.12); h=`<div class=ab style="inset:0;opacity:${seg.type==="search"&&i===0?1:io}">`+h+"</div>";
   }
   const st=document.getElementById("stage"); st.innerHTML=h;

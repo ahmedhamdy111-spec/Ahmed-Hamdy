@@ -1,0 +1,170 @@
+<!doctype html><html lang=ar dir=rtl><head><meta charset=utf-8>
+<!-- Design 3 renderer (Ahmed 2026-12-09: "all four ideas"): search-bar hook, giant counting numbers with the photo
+     inside, dossier polaroids with an "اتسلم" stamp, and an Egypt map with pins. render(t) draws the frame at time t. -->
+<style>
+@font-face{font-family:C;src:url(FONTDIR/Cairo-Bold.ttf);font-weight:700}
+@font-face{font-family:C;src:url(FONTDIR/Cairo-Black.ttf);font-weight:900}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1920px;background:#000;overflow:hidden}
+body{font-family:C;color:#fff;position:relative}
+.ab{position:absolute}.n{direction:ltr;unicode-bidi:isolate;display:inline-block}
+#stage{position:absolute;inset:0}
+.pol{position:absolute;left:130px;top:330px;width:820px;background:#f3f0e8;padding:24px 24px 0;box-shadow:0 30px 70px rgba(0,0,0,.85);transform-origin:50% 40%}
+.pol .ph{width:772px;height:560px;overflow:hidden;position:relative;background:#222}
+.pol .ph img{width:100%;height:100%;object-fit:cover;display:block}
+.pol .cap{height:110px;color:#1b1b1b;font-weight:900;font-size:52px;display:flex;align-items:center;justify-content:center;white-space:nowrap}
+.stamp{position:absolute;border:12px solid #e40001;color:#e40001;font-weight:900;font-size:104px;line-height:1.25;padding:0 34px;border-radius:18px;white-space:nowrap;background:rgba(255,255,255,.05)}
+.txt{position:absolute;left:40px;right:40px;text-align:center}
+.card{position:absolute;overflow:hidden;border-radius:30px;border:5px solid #e40001;box-shadow:0 0 70px rgba(228,1,0,.45);background:#111}
+.card img{width:100%;height:100%;object-fit:cover;display:block;position:absolute;inset:0}
+</style></head><body><div id=stage></div>
+<script>
+let SPEC=null, GEO=null, IMGS={};
+const E={out:x=>1-Math.pow(1-Math.min(Math.max(x,0),1),3), back:x=>{x=Math.min(Math.max(x,0),1);const c=1.9;return 1+(c+1)*Math.pow(x-1,3)+c*Math.pow(x-1,2)}, cl:x=>Math.min(Math.max(x,0),1)};
+function esc(s){return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;")}
+// ---------- map projection (north Egypt crop) ----------
+const LON0=26.6, LAT0=31.95, PX=156, PY=180, MAPY=300;
+function P(lon,lat){return [40+(lon-LON0)*PX, MAPY+(LAT0-lat)*PY]}
+const PINS={west:[30.97,29.98,"غرب القاهرة",-1,62],east:[31.47,30.03,"شرق القاهرة",-1,-30],sahel:[28.73,30.93,"الساحل الشمالي",-1,-22],alex:[29.92,31.2,"اسكندرية",1,-22]};
+const NILE=[[32.9,24.1],[32.75,25.7],[31.9,26.6],[31.06,27.18],[30.75,28.1],[31.1,29.1],[31.24,30.06]];
+const ROS=[[31.24,30.06],[30.9,30.6],[30.42,31.46]], DAM=[[31.24,30.06],[31.3,30.8],[31.82,31.42]];
+function line(pts){return pts.map((p,i)=>(i?"L":"M")+P(p[0],p[1]).map(v=>v.toFixed(1)).join(" ")).join("")}
+function mapSVG(seg,lt){
+  const ring=GEO.features[0].geometry.coordinates[0];
+  let s=`<svg class=ab style="left:0;top:0;direction:ltr" width=1080 height=900><defs><radialGradient id=gl><stop offset=0 stop-color="#e40001" stop-opacity=.85 /><stop offset=1 stop-color="#e40001" stop-opacity=0 /></radialGradient>
+  <clipPath id=cp><rect x=0 y=${MAPY-10} width=1080 height=520 /></clipPath></defs><g clip-path="url(#cp)">
+  <path d="${line(ring)}Z" fill="#121212" stroke="#5a5a5a" stroke-width=3 />
+  <path d="${line(NILE)}" fill=none stroke="#1f5d8f" stroke-width=5 /><path d="${line(ROS)}" fill=none stroke="#1f5d8f" stroke-width=4 /><path d="${line(DAM)}" fill=none stroke="#1f5d8f" stroke-width=4 /></g>
+  <text x=330 y=${MAPY+45} fill="#3d6f99" font-size=40 font-family=C font-weight=700 text-anchor=middle>البحر المتوسط</text>`;
+  const order=["west","east","sahel","alex"];
+  order.forEach((k,i)=>{
+    let [lon,lat,name,side,ly]=PINS[k]; let [x,y]=P(lon,lat);
+    let a=1, dy=0, act=(seg.pin===k);
+    if(seg.drop){const st=0.15+i*0.38; a=E.cl((lt-st)/0.12); dy=-140*(1-E.back((lt-st)/0.4));}
+    if(seg.pin==="abroad") a*=0.35;
+    if(a<=0) return;
+    const pr=act?(1+0.25*Math.sin(lt*7)):1;
+    s+=`<g opacity=${a} transform="translate(0 ${dy})">`;
+    if(act||seg.drop) s+=`<circle cx=${x} cy=${y} r=${(act?70:45)*pr} fill="url(#gl)" />`;
+    s+=`<circle cx=${x} cy=${y} r=${act?16:12} fill="${act?"#fff":"#e40001"}" stroke="#e40001" stroke-width=5 />`;
+    const lx=x+side*30, anc=side<0?"end":"start";
+    s+=`<text x=${lx} y=${y+ly} fill="${act?"#fff":"#bbb"}" font-size=${act?50:38} font-family=C font-weight=900 text-anchor=${anc}>${name}</text></g>`;
+  });
+  if(seg.pin==="abroad"){
+    const [x,y]=P(31.47,30.03); const p=E.out(lt/0.9); const x2=x+(1050-x)*p, y2=y-120*Math.sin(Math.PI*p*0.5);
+    s+=`<path d="M${x} ${y} Q ${(x+1050)/2} ${y-260} ${x2} ${y2}" fill=none stroke="#e40001" stroke-width=6 stroke-dasharray="18 14" />`;
+    if(p>0.95) s+=`<circle cx=1040 cy=${y-120} r=18 fill="#fff" stroke="#e40001" stroke-width=6 />`;
+  }
+  return s+"</svg>";
+}
+// ---------- pieces ----------
+function fitText(el,maxw){let fs=parseFloat(el.style.fontSize);while(el.scrollWidth>maxw&&fs>40){fs-=6;el.style.fontSize=fs+"px"}}
+function textBlock(seg,lt,top){
+  const a=E.out((lt-0.1)/0.3), dy=40*(1-a);
+  let h=`<div class=txt id=tb style="top:${top+dy}px;opacity:${a}">`;
+  if(seg.kicker) h+=`<div style="font-size:64px;font-weight:700;color:#ddd">${esc(seg.kicker)}</div>`;
+  if(seg.title) h+=`<div class=fit style="font-size:${seg.tsize||124}px;font-weight:900;color:#e40001;line-height:1.25;white-space:nowrap">${esc(seg.title)}</div>`;
+  if(seg.sub) h+=`<div style="font-size:${seg.ssize||72}px;font-weight:900;color:#fff;line-height:1.3">${seg.sub}</div>`;
+  if(seg.extra) h+=`<div style="font-size:56px;font-weight:700;color:#bbb;margin-top:6px">${esc(seg.extra)}</div>`;
+  return h+"</div>";
+}
+function curPhoto(seg,lt){const n=seg.photos.length, d=seg.t1-seg.t0; return Math.min(n-1,Math.floor(lt/(d/n)))}
+function photoHTML(name,kb,w,h){
+  if(name.includes("+")){const [a,b]=name.split("+"); const hw=(w-16)/2;
+    return `<div style="display:flex;gap:16px;width:${w}px;height:${h}px"><div style="width:${hw}px;height:${h}px;overflow:hidden"><img src="${IMGS[a]}" style="width:100%;height:100%;object-fit:cover;transform:scale(${kb})"></div><div style="width:${hw}px;height:${h}px;overflow:hidden"><img src="${IMGS[b]}" style="width:100%;height:100%;object-fit:cover;transform:scale(${kb})"></div></div>`}
+  return `<img src="${IMGS[name]}" style="transform:scale(${kb})">`;
+}
+function stampHTML(seg,lt,x,y,st){
+  if(!seg.stamp) return "";
+  const p=(lt-st)/0.18; if(p<0) return "";
+  const sc=1+1.3*(1-E.out(p)), op=Math.min(.95,p*3);
+  return `<div class=stamp style="left:${x}px;top:${y}px;transform:rotate(-13deg) scale(${sc});opacity:${op}">${esc(seg.stamp)} ✓</div>`;
+}
+function shake(seg,lt,st){if(!seg.stamp)return 0;const p=(lt-st-0.16)/0.2;return (p>0&&p<1)?Math.sin(p*40)*10*(1-p):0}
+// ---------- segment types ----------
+function S_search(seg,lt){
+  const q=seg.q, tt=E.cl((lt-0.15)/seg.typeDur), nch=Math.round(q.length*tt);
+  const cur=(Math.floor(lt*3)%2===0||tt<1)?`<span style="display:inline-block;width:6px;height:84px;background:#e40001;vertical-align:middle;margin-right:6px"></span>`:"";
+  let h="";
+  seg.photos.slice(0,2).forEach((p,i)=>{const st=0.9+i*0.35, a=E.out((lt-st)/0.35); if(a<=0)return;
+    h+=`<div class=pol style="width:520px;top:${1060+40*(1-a)}px;left:${i?60:500}px;padding:16px 16px 0;opacity:${a};transform:rotate(${i?4:-5}deg)"><div class=ph style="width:488px;height:360px">${photoHTML(p,1+0.05*lt,488,360)}</div><div class=cap style="height:40px"></div></div>`});
+  h+=`<div class=ab style="left:50px;right:50px;top:700px;height:160px;background:#fff;border-radius:80px;display:flex;align-items:center;padding:0 50px;color:#111;font-size:66px;font-weight:900;box-shadow:0 0 80px rgba(228,1,0,.35)">
+  <svg width=70 height=70 viewBox="0 0 24 24" style="margin-left:26px;flex:none"><circle cx=10 cy=10 r=7 fill=none stroke="#e40001" stroke-width=3 /><line x1=15 y1=15 x2=22 y2=22 stroke="#e40001" stroke-width=3.4 stroke-linecap=round /></svg>
+  <span>${esc(q.slice(0,nch))}</span>${cur}</div>`;
+  h+=`<div class=txt style="top:560px;font-size:52px;font-weight:700;color:#999">السؤال اللي الكل بيسأله</div>`;
+  return h;
+}
+function fmtNum(seg,p){
+  if(!seg.count) return seg.num;
+  const v=seg.val*p; let s=v.toFixed(seg.dec);
+  if(seg.comma){s=Math.round(v).toLocaleString("en-US")}
+  return (seg.pre||"")+s+(seg.suf||"");
+}
+function S_big(seg,lt){
+  const d=seg.t1-seg.t0, hasP=seg.photos&&seg.photos.length;
+  const p=E.out(lt/0.9), sl=E.back(lt/0.35);
+  const numTop=hasP?(seg.kicker?470:420):(seg.kicker?640:600);
+  let h="";
+  if(seg.kicker) h+=`<div class=txt style="top:${numTop-110}px;font-size:76px;font-weight:900;opacity:${E.out(lt/0.25)}">${esc(seg.kicker)}</div>`;
+  const ph=hasP?seg.photos[curPhoto(seg,lt)]:null;
+  const fill=ph&&!ph.includes("+")?`background:url('${IMGS[ph]}') center/${130+10*lt/d}% auto;-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-stroke:5px #e40001;`:`color:#e40001;`;
+  h+=`<div class="txt fit" style="top:${numTop}px;font-size:${seg.nsize||330}px;font-weight:900;line-height:1.05;direction:ltr;white-space:nowrap;${fill}transform:scale(${seg.count?1:(0.6+0.4*sl)});opacity:${E.cl(lt/0.15)}">${esc(fmtNum(seg,p))}</div>`;
+  const lt2=numTop+(seg.nsize||330)*1.05+10;
+  h+=`<div class=txt style="top:${lt2+30*(1-E.out((lt-0.2)/0.3))}px;opacity:${E.out((lt-0.2)/0.3)}"><div style="font-size:${seg.lsize||120}px;font-weight:900;line-height:1.2">${esc(seg.label)}</div>${seg.note?`<div style="font-size:54px;font-weight:700;color:#bbb">${esc(seg.note)}</div>`:""}</div>`;
+  if(hasP){const a=E.out((lt-0.3)/0.35), top=1190+60*(1-a), kb=1+0.06*lt/d;
+    h+=`<div class=card style="left:70px;width:940px;top:${top}px;height:450px;opacity:${a};transform:translateX(${shake(seg,lt,0.6)}px)">${photoHTML(ph,kb,930,440)}</div>`;
+    h+=stampHTML(seg,lt,150,top+250,0.6);
+  }
+  return h;
+}
+function S_dossier(seg,lt){
+  const d=seg.t1-seg.t0, ps=seg.photos||[]; let h="";
+  const n=Math.max(1,ps.length), sub=d/n, ROT=[-4,3,-2.5,2.5], DX=[0,-22,18,-12];
+  const sx=shake(seg,lt,0.45);
+  if(!ps.length){
+    const a=E.out(lt/0.3), sc=1.2-0.2*E.out(lt/0.35);
+    h+=`<div class=ab style="left:130px;top:${360}px;width:820px;height:620px;opacity:${a};transform:translateX(${sx}px) rotate(-2deg) scale(${sc})">
+      <div class=ab style="right:0;top:0;width:300px;height:70px;background:#1c1c1c;border:3px solid #3a3a3a;border-bottom:none;border-radius:18px 18px 0 0"></div>
+      <div class=ab style="left:0;right:0;top:66px;bottom:0;background:linear-gradient(160deg,#1f1f1f,#121212);border:3px solid #3a3a3a;border-radius:0 0 22px 22px;display:flex;flex-direction:column;align-items:center;justify-content:center">
+      <div style="font-size:50px;color:#777;font-weight:700">ملف</div><div class=fit style="font-size:110px;font-weight:900;color:#fff;white-space:nowrap">${esc(seg.title)}</div></div></div>`;
+  }
+  ps.forEach((p,k)=>{
+    const st=k*sub; if(lt<st) return; const q=(lt-st)/0.35, a=E.cl(q*1.6);
+    const sc=1+0.25*(1-E.out(q)), rot=ROT[k%4]+8*(1-E.out(q)); const old=(lt>=(k+1)*sub && k<n-1);
+    const kb=1+0.07*(lt-st)/d;
+    h+=`<div class=pol style="left:${130+DX[k%4]+sx}px;opacity:${a};transform:rotate(${rot}deg) scale(${sc});filter:brightness(${old?0.55:1})"><div class=ph>${photoHTML(p,kb,772,560)}</div><div class=cap>${esc(seg.cap||seg.title)}</div></div>`;
+  });
+  h+=stampHTML(seg,lt,150,ps.length?640:880,0.45);
+  h+=textBlock(seg,lt,1180);
+  return h;
+}
+function S_map(seg,lt){
+  let h=mapSVG(seg,lt);
+  if(seg.photos&&seg.photos.length){
+    const a=E.out((lt-0.35)/0.35), ph=seg.photos[curPhoto(seg,lt)], top=930+50*(1-a);
+    h+=`<div class=card style="left:190px;width:700px;top:${top}px;height:330px;opacity:${a}">${photoHTML(ph,1+0.06*lt/(seg.t1-seg.t0),690,320)}</div>`;
+  }
+  h+=textBlock(seg,lt,seg.photos&&seg.photos.length?1290:1030);
+  return h;
+}
+function S_end(seg,lt){return `<img src="${IMGS.__end}" class=ab style="left:0;top:0;width:1080px;height:1920px;transform:scale(${1+0.04*lt/(seg.t1-seg.t0)})">`}
+const TYPES={search:S_search,big:S_big,dossier:S_dossier,map:S_map,end:S_end};
+async function render(t){
+  let i=SPEC.segs.findIndex(s=>t>=s.t0&&t<s.t1); if(i<0) i=SPEC.segs.length-1;
+  const seg=SPEC.segs[i], lt=t-seg.t0;
+  let h=TYPES[seg.type](seg,lt);
+  if(seg.type!=="end"){
+    const pr=Math.min(1,t/SPEC.endt);
+    h=`<div class=ab style="left:40px;top:64px;width:1000px;height:10px;background:#2c2c2c;border-radius:5px;direction:ltr"><div style="width:${pr*100}%;height:100%;background:#e40001;border-radius:5px"></div></div>
+    <img src="${IMGS.__logo}" class=ab style="left:420px;top:112px;width:240px">
+    <div class=txt style="top:196px;font-size:38px;font-weight:700;color:#8a8a8a">${esc(SPEC.series)}</div>`+h;
+    const io=E.cl(lt/0.12); h=`<div class=ab style="inset:0;opacity:${seg.type==="search"&&i===0?1:io}">`+h+"</div>";
+  }
+  const st=document.getElementById("stage"); st.innerHTML=h;
+  st.querySelectorAll(".fit").forEach(el=>fitText(el,1000));
+  await Promise.all([...st.querySelectorAll("img")].map(im=>im.decode().catch(()=>{})));
+}
+async function init(spec,geo){SPEC=spec;GEO=geo;IMGS=spec.imgs;
+  await document.fonts.load("900 50px C");await document.fonts.load("700 50px C");
+  await Promise.all(Object.values(IMGS).map(u=>{const im=new Image();im.src=u;return im.decode().catch(()=>{})}));}
+</script></body></html>

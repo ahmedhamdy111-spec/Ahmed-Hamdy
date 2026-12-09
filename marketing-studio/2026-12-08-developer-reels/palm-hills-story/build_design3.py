@@ -106,24 +106,22 @@ def add(t, x, g):
     if n > 0: sfx[i:i + n] += g * x[:n]
 def env(n, a=0.002, k=30.0):
     tt = np.arange(n) / SR; return np.minimum(1, tt / a) * np.exp(-k * tt)
-tick = rng.standard_normal(int(0.03 * SR)); tick = np.diff(tick, prepend=0) * env(len(tick), 0.0005, 160)
-n = int(0.45 * SR); tt = np.arange(n) / SR
-thump = (np.sin(2 * np.pi * (95 - 40 * tt) * tt) * env(n, 0.002, 9) + 0.5 * rng.standard_normal(n) * env(n, 0.001, 60))
-n = int(0.12 * SR); tt = np.arange(n) / SR
-pop = np.sin(2 * np.pi * (1100 * np.exp(-25 * tt)) * tt) * env(n, 0.001, 30)
-n = int(0.32 * SR); w = rng.standard_normal(n)
-w = np.convolve(w, np.ones(40) / 40, "same") * np.sin(np.pi * np.arange(n) / n) ** 2; whoosh = w / np.abs(w).max()
+SFXD = os.path.join(HERE, "..", "..", "sfx")   # real sound effects made on ElevenLabs (see marketing-studio/sfx/README.md)
+def load(name):
+    raw = subprocess.check_output(["ffmpeg", "-loglevel", "error", "-i", os.path.join(SFXD, name), "-f", "s16le", "-ac", "1", "-ar", str(SR), "-"])
+    x = np.frombuffer(raw, "<i2").astype(float) / 32768; return x / max(1e-6, np.abs(x).max())
+thump, typing, whoosh, pop = load("stamp.mp3"), load("typing.mp3"), load("whoosh.mp3"), load("pop.mp3")
 for s in segs:
     t0, t1, ty = s["t0"], s["t1"], s["type"]
     if ty == "search":
-        for k in range(len(s["q"])): add(t0 + 0.15 + s["typeDur"] * k / len(s["q"]), tick, 0.35)
+        n_ = int((s["typeDur"] + 0.1) * SR); ty_ = typing[:n_].copy(); ty_[-2000:] *= np.linspace(1, 0, 2000); add(t0 + 0.15, ty_, 0.5)
     if ty == "dossier":
         n_ = max(1, len(s["photos"]))
-        for k in range(n_): add(t0 + k * (t1 - t0) / n_, whoosh, 0.18)
-        if s.get("stamp"): add(t0 + 0.45, thump, 0.9)
+        for k in range(n_): add(t0 + k * (t1 - t0) / n_, whoosh, 0.35)
+        if s.get("stamp"): add(t0 + 0.45, thump, 1.0)
     if ty == "big":
-        add(t0, whoosh, 0.14)
-        if s.get("stamp"): add(t0 + 0.6, thump, 0.9)
+        add(t0, whoosh, 0.3)
+        if s.get("stamp"): add(t0 + 0.6, thump, 1.0)
     if ty == "map":
         if s.get("drop"):
             for k in range(4): add(t0 + 0.15 + k * 0.38 + 0.3, pop, 0.4)

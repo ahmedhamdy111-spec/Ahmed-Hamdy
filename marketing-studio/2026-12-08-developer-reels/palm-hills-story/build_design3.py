@@ -85,15 +85,25 @@ C = [
 assert len(C) == len(TL), (len(C), len(TL))
 TASHKEEL = re.compile("[ً-ْ]")
 imgs = {"__logo": "file://" + os.path.join(WORK, "logo-light.png"), "__end": "file://" + os.path.join(WORK, "endcard.png")}
+# Real video clips (Ahmed 2026-12-09): official Palm Hills Badya drone film from the developer's sales group,
+# kept in work/src/vid/badya_official_progress.mov; clean shots (no logos/text) cut to 30fps JPG frames in work/src/vid/<clip>/.
+VIDEO = {13: "vid:badya_a", 14: "vid:badya_b", 15: "vid:badya_c"}
+vids = {}
+for clip in set(VIDEO.values()):
+    d = os.path.join(SRC, "vid", clip[4:]); fr = sorted(os.listdir(d))
+    vids[clip] = len(fr)
+    for k, f in enumerate(fr): imgs[f"{clip}#{k}"] = "file://" + os.path.join(d, f)
 segs = []
 for i, ((_, ph), c) in enumerate(zip(TL, C)):
     c = {k: (TASHKEEL.sub("", v) if isinstance(v, str) else v) for k, v in c.items() if v is not None}
+    if i in VIDEO: ph = [VIDEO[i]]
     c.update(t0=T[i], t1=T[i + 1], photos=ph or [])
     for p in ph or []:
+        if p.startswith("vid:"): continue
         for q in p.split("+"): imgs[q] = "file://" + os.path.join(SRC, q)
     segs.append(c)
 segs.append(dict(type="end", t0=ENDT, t1=TOTAL + 1))
-spec = dict(segs=segs, imgs=imgs, endt=ENDT, series="ملف رقم 01 · بالم هيلز", html=os.path.join(OUT, "render.html"))
+spec = dict(segs=segs, imgs=imgs, vids=vids, endt=ENDT, series="ملف رقم 01 · بالم هيلز", html=os.path.join(OUT, "render.html"))
 html = open(os.path.join(D3, "render.html"), encoding="utf-8").read().replace("FONTDIR", "file://" + WORK)
 open(spec["html"], "w", encoding="utf-8").write(html)
 json.dump(spec, open(os.path.join(OUT, "spec.json"), "w"), ensure_ascii=False)

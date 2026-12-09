@@ -69,7 +69,10 @@ function textBlock(seg,lt,top){
   return h+"</div>";
 }
 function curPhoto(seg,lt){const n=seg.photos.length, d=seg.t1-seg.t0; return Math.min(n-1,Math.floor(lt/(d/n)))}
+let SEGLT=0;
+function R(name){if(!name.startsWith('vid:'))return name;const n=SPEC.vids[name];return name+'#'+Math.min(n-1,Math.floor(SEGLT*30))}
 function photoHTML(name,kb,w,h){
+  name=R(name);
   if(name.includes("+")){const [a,b]=name.split("+"); const hw=(w-16)/2;
     return `<div style="display:flex;gap:16px;width:${w}px;height:${h}px"><div style="width:${hw}px;height:${h}px;overflow:hidden"><img src="${IMGS[a]}" style="width:100%;height:100%;object-fit:cover;transform:scale(${kb})"></div><div style="width:${hw}px;height:${h}px;overflow:hidden"><img src="${IMGS[b]}" style="width:100%;height:100%;object-fit:cover;transform:scale(${kb})"></div></div>`}
   return `<img src="${IMGS[name]}" style="transform:scale(${kb})">`;
@@ -107,7 +110,7 @@ function S_big(seg,lt){
   let h="";
   if(seg.kicker) h+=`<div class=txt style="top:${numTop-110}px;font-size:76px;font-weight:900;opacity:${E.out(lt/0.25)}">${esc(seg.kicker)}</div>`;
   const ph=hasP?seg.photos[curPhoto(seg,lt)]:null;
-  const fill=ph&&!ph.includes("+")?`background:url('${IMGS[ph]}') center/${130+10*lt/d}% auto;-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-stroke:5px #e40001;`:`color:#e40001;`;
+  const fill=ph&&!ph.includes("+")?`background:url('${IMGS[R(ph)]}') center/${130+10*lt/d}% auto;-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-stroke:5px #e40001;`:`color:#e40001;`;
   h+=`<div class="txt fit" style="top:${numTop}px;font-size:${seg.nsize||330}px;font-weight:900;line-height:1.05;direction:ltr;white-space:nowrap;${fill}transform:scale(${seg.count?1:(0.6+0.4*sl)});opacity:${E.cl(lt/0.15)}">${esc(fmtNum(seg,p))}</div>`;
   const lt2=numTop+(seg.nsize||330)*1.05+10;
   h+=`<div class=txt style="top:${lt2+30*(1-E.out((lt-0.2)/0.3))}px;opacity:${E.out((lt-0.2)/0.3)}"><div style="font-size:${seg.lsize||120}px;font-weight:900;line-height:1.2">${esc(seg.label)}</div>${seg.note?`<div style="font-size:54px;font-weight:700;color:#bbb">${esc(seg.note)}</div>`:""}</div>`;
@@ -151,7 +154,7 @@ function S_end(seg,lt){return `<img src="${IMGS.__end}" class=ab style="left:0;t
 const TYPES={search:S_search,big:S_big,dossier:S_dossier,map:S_map,end:S_end};
 async function render(t){
   let i=SPEC.segs.findIndex(s=>t>=s.t0&&t<s.t1); if(i<0) i=SPEC.segs.length-1;
-  const seg=SPEC.segs[i], lt=t-seg.t0;
+  const seg=SPEC.segs[i], lt=t-seg.t0; SEGLT=lt;
   let h=TYPES[seg.type](seg,lt);
   if(seg.type!=="end"){
     const pr=Math.min(1,t/SPEC.endt);

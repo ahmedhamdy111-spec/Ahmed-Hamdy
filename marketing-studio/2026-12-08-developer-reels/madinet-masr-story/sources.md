@@ -38,3 +38,11 @@ Pages: A = https://www.madinetmasr.com/en/about-us and https://madinetmasr.com/a
 | Official renders | src/off/sa_banner.webp, tj_banner.webp, ta_star.webp, bf_pano.webp, ta_banner.webp, zahw_banner.jpg | assets.live.beyond-creation.net/madinet-masr/media/library/ (the images madinetmasr.com serves on its project pages) | no watermark, no close-up people (checked on contact sheet). tj_goolf.jpg NOT used (people on the lawn) |
 | Photos from our DB | src/<uuid>.webp/png | web_public_listings, developer_slug = madinet-masr: b429113e, 0656288e (Sarai), 15e602a0 (Butterfly), 2f2c48a6 (Talala), 80c66758 (Taj City) | not used: 5494e2d6 (render-studio mark) |
 | Monument photo | (removed) | | Ahmed 2026-12-08: scene 1975 is a black card |
+
+# Sources v3 (checked 2026-12-09, curl from the official pages)
+- About (EN/AR): History 1959/1975/1996/2012/2017/2021/2023 as above. Facts & Figures: "27,116 Units Sold", "12,827,091 Total Landbank", "29 Projects", "67 Years Of Operation". Leadership: "Abdallah Sallam — President & Chief Executive Officer"; AR 2021 line "تعيين المهندس عبدالله سلام رئيساً تنفيذياً". IR news (Oct 21, 2026) says "since he assumed leadership in 2022": year not used.
+- Taj City page: "3.7 million sqm ... Suez Road", "15 Minutes from Cairo International Airport", highlights "Klub Kayan", "Lémania Swiss International School", "Taj Sultan's Mosque".
+- Sarai page: "Encompassing 5.5 million square meters ... in the heart of New Cairo", "5 Minutes from The New Capital".
+- The Butterfly: "Mostakbal City - New Cairo". Talala: "Between Cairo–Ismailia & Cairo–Suez Roads - New Cairo". Zahw: "Madinet Masr's first project in Assiut, spans 437,549 SQM on the Assiut Plateau".
+- Buyut Al-Khalifa (news, Apr 14, 2025): heritage revival on Al-Rukbiyya Street, Historic Cairo, with Built Environment Collective, under the Supreme Council of Antiquities; 3,000 sqm, 2 historic buildings restored, 19 facades. CSR, not a sales project.
+- IR home, 9M 2026: 45.4 BN New Sales, 4256 Units Sold, 1787 Units Delivered (Nov 01, 2026 release).
